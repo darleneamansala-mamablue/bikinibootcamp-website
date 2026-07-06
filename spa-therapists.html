@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meet the expert healers at Bikini Bootcamp Amansala — massage therapists, energy healers, and holistic practitioners rooted in ancient Mayan traditions in Tulum, Mexico.">
+<meta name="keywords" content="Amansala spa therapists, Tulum massage therapists, holistic healers Tulum, Bikini Bootcamp spa, Mayan healing Tulum, facial Tulum, reflexology Tulum">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Spa Healers & Therapists | Bikini Bootcamp Amansala Tulum">
+<meta property="og:description" content="Meet the expert healers at Bikini Bootcamp Amansala — massage therapists, energy healers, and holistic practitioners rooted in ancient Mayan traditions in Tulum, Mexico.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/spa-therapists">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Spa Healers & Therapists | Bikini Bootcamp Amansala Tulum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --sand: #f5efe6;
+  --sand-light: #faf7f2;
+  --driftwood: #b8a99a;
+  --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d;
+  --deep: #2c261e;
+  --ocean: #6bb5b5;
+  --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a;
+  --white: #ffffff;
+  --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif;
+  --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-weight: 300; color: var(--deep); background: var(--sand); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* ─── NAV ─── */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 36px; display: flex; justify-content: space-between; align-items: center; transition: all 0.4s ease; background: transparent; }
+.nav.scrolled { background: rgba(247,242,234,0.97); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(196,168,130,0.25); padding: 12px 36px; }
+.nav-logo { text-decoration: none; }
+.nav-logo-img { height: 48px; width: auto; display: block; transition: opacity 0.3s; opacity: 0.92; }
+.nav-logo-img:hover { opacity: 1; }
+.nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+.nav-links a { color: rgba(255,255,255,0.9); text-decoration: none; font-family: var(--font-block); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-shadow: 0 1px 6px rgba(0,0,0,0.5); transition: color 0.25s, opacity 0.25s; }
+.nav-links a:hover { color: #fff; opacity: 0.75; }
+.nav.scrolled .nav-links a { color: #7a6450; text-shadow: none; }
+.nav.scrolled .nav-links a:hover { color: #4a3c2e; opacity: 1; }
+.nav-cta { padding: 8px 20px !important; border: 1px solid rgba(255,255,255,0.7) !important; color: rgba(255,255,255,0.95) !important; border-radius: 4px !important; letter-spacing: 0.2em !important; text-shadow: none !important; transition: background 0.3s, color 0.3s, border-color 0.3s !important; }
+.nav-cta:hover { background: rgba(255,255,255,0.15) !important; }
+.nav.scrolled .nav-cta { border-color: #9e7e5a !important; color: #4a3c2e !important; }
+.nav.scrolled .nav-cta:hover { background: #9e7e5a !important; color: #fff !important; }
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(62,52,42,0.82); backdrop-filter: blur(16px); min-width: 130px; padding: 12px 0 8px; z-index: 200; }
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.65rem; letter-spacing: 0.2em; white-space: nowrap; color: rgba(255,255,255,0.8); text-decoration: none; font-family: var(--font-body); text-transform: uppercase; font-weight: 300; }
+.dropdown-menu a:hover { color: #fff; }
+.nav.scrolled .dropdown-menu { background: rgba(247,242,234,0.98); border: 1px solid rgba(196,168,130,0.2); box-shadow: 0 4px 24px rgba(44,38,30,0.1); }
+.nav.scrolled .dropdown-menu a { color: #7a6450; }
+.nav.scrolled .dropdown-menu a:hover { color: #2c261e; }
+.mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 101; }
+.mobile-toggle span { width: 24px; height: 1.5px; background: var(--white); transition: 0.3s; }
+@media (max-width: 768px) {
+  .mobile-toggle { display: flex; }
+  .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(44,38,30,0.97); flex-direction: column; justify-content: center; align-items: center; gap: 28px; }
+  .nav-links.show { display: flex; }
+  .nav-links a { font-size: 0.82rem; color: rgba(255,255,255,0.88) !important; text-shadow: none !important; }
+}
+
+/* ─── HERO ─── */
+.spa-hero {
+  height: 72vh;
+  min-height: 560px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.spa-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('spa-massage-included.jpg');
+  background-size: cover;
+  background-position: center 40%;
+  transform: scale(1.04);
+  transition: transform 8s ease;
+}
+.spa-hero:hover .spa-hero-bg { transform: scale(1); }
+.spa-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(44,38,30,0.82) 0%, rgba(44,38,30,0.25) 55%, transparent 100%);
+}
+.spa-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 64px 60px;
+  color: white;
+}
+.spa-hero-content .section-block {
+  font-family: var(--font-block);
+  font-size: 0.65rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ocean-light);
+  display: block;
+  margin-bottom: 16px;
+}
+.spa-hero-content h1 {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+.spa-hero-content p {
+  font-size: 1rem;
+  font-family: var(--font-elegant);
+  font-style: italic;
+  color: rgba(255,255,255,0.72);
+  max-width: 520px;
+  line-height: 1.7;
+}
+@media (max-width: 680px) {
+  .spa-hero-content { padding: 48px 28px; }
+  .spa-hero-content h1 { font-size: 2.4rem; }
+}
+
+/* ─── INTRO STRIP ─── */
+.spa-intro {
+  background: var(--deep);
+  padding: 52px 60px;
+  text-align: center;
+}
+.spa-intro p {
+  font-family: var(--font-elegant);
+  font-size: clamp(1.05rem, 1.8vw, 1.28rem);
+  font-style: italic;
+  color: rgba(255,255,255,0.7);
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.85;
+}
+
+/* ─── THERAPISTS GRID ─── */
+.therapists-section {
+  padding: 100px 40px;
+  background: var(--sand-light);
+}
+.therapists-section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+.section-block {
+  font-family: var(--font-block);
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--earth);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 14px;
+}
+.section-heading {
+  font-family: var(--font-elegant);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  color: var(--deep);
+  line-height: 1.15;
+}
+
+/* Therapist card */
+.therapist-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.therapist-card {
+  background: var(--white);
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  min-height: 380px;
+  overflow: hidden;
+}
+.therapist-photo {
+  position: relative;
+  overflow: hidden;
+  background: var(--cream);
+}
+.therapist-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.6s ease;
+}
+.therapist-card:hover .therapist-photo img { transform: scale(1.04); }
+.therapist-info {
+  padding: 52px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.therapist-name {
+  font-family: var(--font-elegant);
+  font-size: 2.4rem;
+  font-weight: 400;
+  color: var(--deep);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.therapist-title {
+  font-family: var(--font-block);
+  font-size: 0.6rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ocean-deep);
+  margin-bottom: 20px;
+}
+.therapist-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 24px;
+}
+.therapist-tag {
+  font-family: var(--font-block);
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--earth);
+  border: 1px solid var(--driftwood);
+  padding: 5px 12px;
+}
+.therapist-bio {
+  font-size: 0.88rem;
+  color: var(--driftwood-dark);
+  line-height: 1.85;
+  font-weight: 300;
+}
+
+@media (max-width: 860px) {
+  .therapist-card { grid-template-columns: 280px 1fr; }
+  .therapist-info { padding: 40px 44px; }
+  .therapist-name { font-size: 1.9rem; }
+}
+@media (max-width: 640px) {
+  .therapist-card { grid-template-columns: 1fr; grid-template-rows: 320px auto; }
+  .therapist-info { padding: 32px 28px; }
+  .therapists-section { padding: 72px 20px; }
+}
+
+/* ─── SPA STRIP ─── */
+.spa-services-strip {
+  background: var(--cream);
+  padding: 80px 40px;
+  text-align: center;
+}
+.spa-services-strip .section-block { color: var(--driftwood-dark); margin-bottom: 10px; }
+.spa-services-strip h2 {
+  font-family: var(--font-elegant);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 300;
+  color: var(--deep);
+  margin-bottom: 12px;
+}
+.spa-services-strip .sub {
+  font-family: var(--font-elegant);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--earth);
+  opacity: 0.7;
+  display: block;
+  margin-bottom: 52px;
+}
+.services-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+.service-pill {
+  font-family: var(--font-block);
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--deep);
+  border: 1px solid var(--driftwood);
+  padding: 13px 28px;
+}
+
+/* ─── FINAL CTA ─── */
+.final-cta {
+  background: var(--deep);
+  padding: 96px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.final-cta::before { content: ''; position: absolute; top: -60%; left: -40%; width: 180%; height: 220%; background: radial-gradient(ellipse, rgba(255,255,255,0.04) 0%, transparent 60%); }
+.final-cta .label { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--ocean-light); opacity: 0.8; margin-bottom: 20px; display: block; }
+.final-cta h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; color: var(--white); margin-bottom: 14px; }
+.final-cta p { font-family: var(--font-elegant); font-style: italic; color: rgba(255,255,255,0.55); font-size: 1.05rem; margin-bottom: 40px; }
+.cta-btn { display: inline-block; padding: 15px 48px; background: var(--white); color: var(--deep); text-decoration: none; font-family: var(--font-block); font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 400; border-radius: 50px; transition: all 0.4s ease; position: relative; }
+.cta-btn:hover { background: var(--ocean); color: var(--white); }
+.cta-btn-outline { background: transparent; color: var(--white) !important; border: 1px solid rgba(255,255,255,0.5); margin-left: 12px; }
+.cta-btn-outline:hover { background: rgba(255,255,255,0.1) !important; color: var(--white) !important; border-color: rgba(255,255,255,0.8); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: rgba(44,38,30,0.97);
+  padding: 36px 40px;
+  text-align: center;
+}
+footer .footer-address { font-family: var(--font-brush); font-size: 1.4rem; color: var(--white); opacity: 0.85; margin-bottom: 14px; display: block; }
+footer p { font-size: 0.85rem; color: var(--white); opacity: 0.8; letter-spacing: 0.08em; font-weight: 300; }
+footer a { color: var(--white); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp — A Vacation With a Purpose" class="nav-logo-img"/>
+  </a>
+  <ul class="nav-links">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="typical-day.html">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="spa-hero">
+  <div class="spa-hero-bg"></div>
+  <div class="spa-hero-overlay"></div>
+  <div class="spa-hero-content">
+    <span class="section-block">Bikini Bootcamp &mdash; Amansala Tulum</span>
+    <h1>The Healers</h1>
+    <p>Ancient traditions. Skilled hands. Each therapist brings a lifetime of practice rooted in Mayan wisdom and holistic care.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<div class="spa-intro">
+  <p>Our spa team at Amansala is more than a collection of treatments — they are keepers of tradition. From Maya Abdominal Therapy to deep tissue bodywork and sacred Temazcal ceremonies, every session is an offering of genuine care and ancestral knowledge.</p>
+</div>
+
+<!-- THERAPISTS -->
+<section class="therapists-section">
+  <div class="therapists-section-header">
+    <span class="section-block">Our Team</span>
+    <h2 class="section-heading">Meet the Therapists</h2>
+  </div>
+
+  <div class="therapist-grid">
+
+    <!-- Maria Luisa -->
+    <div class="therapist-card">
+      <div class="therapist-photo">
+        <img src="therapist-maria-luisa.png" alt="Maria Luisa">
+      </div>
+      <div class="therapist-info">
+        <div class="therapist-name">Maria Luisa</div>
+        <div class="therapist-title">Holistic Healer &amp; Ceremony Leader</div>
+        <div class="therapist-tags">
+          <span class="therapist-tag">Arvigo Therapy</span>
+          <span class="therapist-tag">Maya Abdominal</span>
+          <span class="therapist-tag">Limpieza de Huevos</span>
+          <span class="therapist-tag">Sweatlodge</span>
+          <span class="therapist-tag">Facial</span>
+        </div>
+        <p class="therapist-bio">Maria Luisa is a master practitioner of Arvigo Maya Abdominal Therapy — a sacred healing tradition that supports digestion, reproductive health, and emotional release by restoring natural alignment to the abdominal organs. She also leads the deeply moving Limpieza de Huevos (egg cleanse), a traditional Mayan energetic clearing ritual, and guides participants through the transformative Sweatlodge ceremony with reverence and care.</p>
+      </div>
+    </div>
+
+    <!-- Gabby -->
+    <div class="therapist-card">
+      <div class="therapist-photo">
+        <img src="therapist-gabby.png" alt="Gabby">
+      </div>
+      <div class="therapist-info">
+        <div class="therapist-name">Gabby</div>
+        <div class="therapist-title">Holistic Massage Therapist &amp; Temazcal Leader</div>
+        <div class="therapist-tags">
+          <span class="therapist-tag">Deep Tissue</span>
+          <span class="therapist-tag">Holistic Massage</span>
+          <span class="therapist-tag">Temazcal</span>
+          <span class="therapist-tag">Facial</span>
+        </div>
+        <p class="therapist-bio">Gabby specializes in deep tissue holistic massage, working intuitively with each body to release tension, restore circulation, and invite profound relaxation. She brings the same depth of presence to her role as a Temazcal leader — guiding women through the ancient steam lodge ceremony with ceremony, song, and intention, creating a space of powerful renewal and inner clarity.</p>
+      </div>
+    </div>
+
+    <!-- Laura -->
+    <div class="therapist-card">
+      <div class="therapist-photo">
+        <img src="therapist-laura.png" alt="Laura">
+      </div>
+      <div class="therapist-info">
+        <div class="therapist-name">Laura</div>
+        <div class="therapist-title">Massage Therapist</div>
+        <div class="therapist-tags">
+          <span class="therapist-tag">Deep Tissue</span>
+          <span class="therapist-tag">Thai Massage</span>
+          <span class="therapist-tag">Prenatal</span>
+          <span class="therapist-tag">Facial</span>
+        </div>
+        <p class="therapist-bio">Laura blends three powerful modalities into sessions tailored to each guest's needs. Her deep tissue work targets chronic tension and muscular fatigue built up through active programming. Her Thai massage approach uses assisted stretching and acupressure to restore flexibility and energetic flow. She also holds specialized training in prenatal massage, offering safe, nurturing support for expecting mothers throughout their retreat.</p>
+      </div>
+    </div>
+
+    <!-- Graciela -->
+    <div class="therapist-card">
+      <div class="therapist-photo">
+        <img src="therapist-graciela.png" alt="Graciela">
+      </div>
+      <div class="therapist-info">
+        <div class="therapist-name">Graciela</div>
+        <div class="therapist-title">Mayan Healing Arts</div>
+        <div class="therapist-tags">
+          <span class="therapist-tag">Mayan Traditions</span>
+          <span class="therapist-tag">Deep Tissue</span>
+          <span class="therapist-tag">Facial</span>
+        </div>
+        <p class="therapist-bio">Graciela carries a living lineage of Mayan healing techniques passed down through generations of traditional Mexican healers. Her sessions weave deep tissue bodywork with ancient Mayan ceremonial touch — a combination that addresses both the physical body and the energetic field simultaneously. Guests often describe her sessions as the most profoundly grounding and restorative experience of their entire retreat.</p>
+      </div>
+    </div>
+
+    <!-- Julian — full width -->
+    <div class="therapist-card">
+      <div class="therapist-photo">
+        <img src="therapist-julian.png" alt="Julian">
+      </div>
+      <div class="therapist-info">
+        <div class="therapist-name">Julian</div>
+        <div class="therapist-title">Body &amp; Sound Healing Therapist</div>
+        <div class="therapist-tags">
+          <span class="therapist-tag">Deep Tissue</span>
+          <span class="therapist-tag">Sound Therapy</span>
+          <span class="therapist-tag">Reflexology</span>
+        </div>
+        <p class="therapist-bio">Julian offers a multi-sensory healing experience that works on the body and mind simultaneously. His deep tissue sessions address structural tension with precision and expertise. He integrates sound therapy — using tuning forks, singing bowls, and vibrational instruments — to dissolve stress at a cellular level and restore harmonic balance throughout the nervous system. His reflexology practice maps the entire body through the feet and hands, promoting systemic healing and deep rest that guests feel for days after their session.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SPA SERVICES -->
+<section class="spa-services-strip">
+  <span class="section-block">Available Treatments</span>
+  <h2>Spa Services at Amansala</h2>
+  <span class="sub">All spa treatments can be added to your retreat package</span>
+  <div class="services-list">
+    <span class="service-pill">Deep Tissue Massage</span>
+    <span class="service-pill">Thai Massage</span>
+    <span class="service-pill">Prenatal Massage</span>
+    <span class="service-pill">Maya Abdominal Therapy</span>
+    <span class="service-pill">Sound Healing</span>
+    <span class="service-pill">Reflexology</span>
+    <span class="service-pill">Limpieza de Huevos</span>
+    <span class="service-pill">Temazcal Ceremony</span>
+    <span class="service-pill">Sweatlodge</span>
+    <span class="service-pill">Mayan Clay Ritual</span>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <span class="label">Reserve Your Place</span>
+  <h2>Ready to heal?</h2>
+  <p>Spa treatments are included or available as add-ons to your Bikini Bootcamp experience.</p>
+  <div>
+    <a href="index.html#dates" class="cta-btn">Book Your Retreat</a>
+    <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" class="cta-btn cta-btn-outline">Ask About Spa Add-Ons</a>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+</script>
+
+</body>
+</html>

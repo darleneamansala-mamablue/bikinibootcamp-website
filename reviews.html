@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Read verified 5-star reviews from Bikini Bootcamp and Restore & Renew guests at Amansala Tulum. See why guests return year after year to this transformative experience.">
+<meta name="keywords" content="Bikini Bootcamp reviews, Amansala reviews, Tulum retreat reviews, wellness retreat testimonials, Bikini Bootcamp testimonials, Restore and Renew reviews">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Guest Reviews | Bikini Bootcamp at Amansala Tulum">
+<meta property="og:description" content="Read verified 5-star reviews from Bikini Bootcamp and Restore & Renew guests at Amansala Tulum. See why guests return year after year to this transformative experience.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/reviews">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Guest Reviews | Bikini Bootcamp at Amansala Tulum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --sand: #f5efe6;
+  --sand-light: #faf7f2;
+  --driftwood: #b8a99a;
+  --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d;
+  --deep: #2c261e;
+  --ocean: #6bb5b5;
+  --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a;
+  --white: #ffffff;
+  --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif;
+  --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: var(--deep);
+  background: var(--sand);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── NAV ─── */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.4s ease, padding 0.4s ease;
+}
+.nav.scrolled {
+  background: rgba(44,38,30,0.96);
+  padding: 12px 36px;
+  backdrop-filter: blur(8px);
+}
+.nav-logo img { height: 52px; transition: height 0.4s ease; }
+.nav.scrolled .nav-logo img { height: 40px; }
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+  align-items: center;
+}
+.nav-links a {
+  font-family: var(--font-block);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--ocean-light); }
+.nav-links .nav-cta {
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 8px 18px;
+}
+.nav-links .nav-cta:hover {
+  background: var(--ocean);
+  border-color: var(--ocean);
+  color: var(--white);
+}
+.mobile-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+.mobile-toggle span {
+  display: block;
+  width: 24px; height: 1px;
+  background: var(--white);
+}
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  background: rgba(44,38,30,0.97);
+  min-width: 200px;
+  padding: 12px 0;
+  z-index: 200;
+}
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  color: rgba(245,240,230,0.8);
+  white-space: nowrap;
+}
+.dropdown-menu a:hover { color: #fff; }
+.nav.scrolled .dropdown-menu { background: rgba(247,242,234,0.98); border: 1px solid rgba(196,168,130,0.2); box-shadow: 0 4px 24px rgba(44,38,30,0.1); }
+.nav.scrolled .dropdown-menu a { color: #7a6450; }
+.nav.scrolled .dropdown-menu a:hover { color: #2c261e; }
+@media (max-width: 768px) {
+  .mobile-toggle { display: flex; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: #6b5a48;
+    flex-direction: column;
+    padding: 24px 36px;
+    gap: 20px;
+  }
+  .nav-links.show { display: flex; }
+}
+
+/* ─── HERO ─── */
+.reviews-hero {
+  height: 65vh;
+  min-height: 460px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.reviews-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('strip-pool-beach.jpg');
+  background-size: cover;
+  background-position: center 40%;
+  transform: scale(1.04);
+  transition: transform 8s ease;
+}
+.reviews-hero-bg.loaded { transform: scale(1); }
+.reviews-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(44,38,30,0.88) 0%, rgba(44,38,30,0.25) 55%, transparent 100%);
+}
+.reviews-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 60px 72px;
+}
+.reviews-hero-label {
+  font-family: var(--font-block);
+  font-size: 0.72rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ocean-light);
+  margin-bottom: 16px;
+}
+.reviews-hero-title {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.1;
+}
+@media (max-width: 768px) {
+  .reviews-hero-content { padding: 0 24px 52px; }
+}
+
+/* ─── STATS BAR ─── */
+.stats-bar {
+  background: var(--deep);
+  padding: 30px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 36px;
+}
+.stat-stars {
+  color: var(--ocean-light);
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+.stat-label {
+  font-family: var(--font-block);
+  font-size: 0.65rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(245,240,230,0.75);
+}
+.stat-value {
+  font-family: var(--font-elegant);
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: var(--white);
+}
+.stat-divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(245,240,230,0.12);
+}
+
+/* ─── FILTER TABS ─── */
+.filter-section {
+  background: var(--cream);
+  padding: 36px 40px 0;
+  border-bottom: 1px solid rgba(184,169,154,0.2);
+}
+.filter-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  gap: 4px;
+}
+.filter-tab {
+  font-family: var(--font-block);
+  font-size: 0.62rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--driftwood-dark);
+  padding: 12px 24px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  background: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  margin-bottom: -1px;
+}
+.filter-tab.active {
+  color: var(--ocean-deep);
+  border-bottom-color: var(--ocean-deep);
+}
+.filter-tab:hover { color: var(--deep); }
+
+/* ─── REVIEWS GRID ─── */
+.reviews-section {
+  background: var(--cream);
+  padding: 64px 40px 96px;
+}
+.reviews-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  columns: 2;
+  column-gap: 28px;
+}
+.review-card {
+  break-inside: avoid;
+  background: var(--white);
+  border-radius: 2px;
+  padding: 36px 36px 32px;
+  margin-bottom: 28px;
+  border: 1px solid rgba(184,169,154,0.15);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.review-card:hover {
+  box-shadow: 0 8px 40px rgba(44,38,30,0.08);
+  transform: translateY(-2px);
+}
+.review-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.review-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ocean);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-block);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  flex-shrink: 0;
+}
+.review-meta-name {
+  font-family: var(--font-block);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--deep);
+  margin-bottom: 4px;
+}
+.review-meta-retreat {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--ocean-deep);
+}
+.review-meta-date {
+  font-size: 0.72rem;
+  color: var(--driftwood-dark);
+  margin-top: 2px;
+}
+.review-text {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #3a3530;
+  line-height: 1.85;
+  margin-bottom: 24px;
+}
+.review-stars {
+  color: var(--ocean);
+  font-size: 1rem;
+  letter-spacing: 3px;
+}
+.review-badge {
+  display: inline-block;
+  font-family: var(--font-block);
+  font-size: 0.52rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 50px;
+  margin-top: 12px;
+  margin-left: 2px;
+}
+.badge-bbc {
+  background: rgba(92,79,61,0.08);
+  color: var(--earth);
+}
+.badge-rnr {
+  background: rgba(107,181,181,0.1);
+  color: var(--ocean-deep);
+}
+
+@media (max-width: 900px) {
+  .reviews-inner { columns: 1; }
+  .reviews-section { padding: 48px 24px 72px; }
+}
+
+/* ─── CTA ─── */
+.reviews-cta {
+  padding: 100px 40px;
+  background: var(--deep);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.reviews-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('strip-pool-beach.jpg') center/cover no-repeat;
+  opacity: 0.06;
+}
+.reviews-cta-inner { position: relative; z-index: 1; }
+.reviews-cta h2 {
+  font-family: var(--font-elegant);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+.reviews-cta p {
+  font-size: 0.95rem;
+  color: rgba(245,240,230,0.75);
+  line-height: 1.8;
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+.cta-btn {
+  display: inline-block;
+  padding: 16px 48px;
+  background: var(--ocean-deep);
+  color: var(--white);
+  font-family: var(--font-block);
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.cta-btn:hover { background: var(--ocean); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--deep);
+  padding: 40px;
+  text-align: center;
+  border-top: 1px solid rgba(245,240,230,0.06);
+}
+footer p {
+  font-family: var(--font-block);
+  font-size: 0.52rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(245,240,230,0.3);
+}
+footer a { color: rgba(245,240,230,0.4); text-decoration: none; }
+footer a:hover { color: var(--ocean-light); }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="index.html#experience">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html" class="active">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html" class="active">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="reviews-hero">
+  <div class="reviews-hero-bg" id="heroBg"></div>
+  <div class="reviews-hero-overlay"></div>
+  <div class="reviews-hero-content">
+    <div class="reviews-hero-label">Guest Experiences</div>
+    <h1 class="reviews-hero-title">What our guests say</h1>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div>
+      <div class="stat-value">5.0</div>
+      <div class="stat-label">Average Rating</div>
+    </div>
+    <div class="stat-stars">★★★★★</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div>
+      <div class="stat-value">11</div>
+      <div class="stat-label">Verified Reviews</div>
+    </div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div>
+      <div class="stat-value">100%</div>
+      <div class="stat-label">Would Recommend</div>
+    </div>
+  </div>
+</div>
+
+<!-- FILTER TABS -->
+<div class="filter-section">
+  <div class="filter-inner">
+    <button class="filter-tab active" onclick="filterReviews('all', this)">All Reviews</button>
+    <button class="filter-tab" onclick="filterReviews('bbc', this)">Bikini Bootcamp</button>
+    <button class="filter-tab" onclick="filterReviews('rnr', this)">Restore &amp; Renew</button>
+  </div>
+</div>
+
+<!-- REVIEWS GRID -->
+<section class="reviews-section">
+  <div class="reviews-inner" id="reviewsGrid">
+
+    <!-- Blaine K -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">BK</div>
+        <div>
+          <div class="review-meta-name">Blaine K</div>
+          <div class="review-meta-retreat">Amansala &mdash; December 2025</div>
+          <div class="review-meta-date">Via TripAdvisor &mdash; December 2025</div>
+        </div>
+      </div>
+      <p class="review-text"><strong>Amansala treats you like family!!!</strong><br><br>Ty for the best time! Our 1st trip to Mexico was excellent. Fabian, Jorge, Yolanda, Ryan, will take care of you plus all the other staff are friendly, helpful, supportive. Have a massage with Gabi, and do the sound bath for extra relaxation! Beautiful, clean property. Can't wait to come back!<br><br><em>Insider tip: Play with the dogs!</em></p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+    <!-- Julia 8 -->
+    <div class="review-card" data-type="rnr">
+      <div class="review-header">
+        <div class="review-avatar">J8</div>
+        <div>
+          <div class="review-meta-name">Julia 8</div>
+          <div class="review-meta-retreat">Restore and Renew &mdash; Dec 10&ndash;16</div>
+          <div class="review-meta-date">January 15, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">This was my fourth time visiting Amansala, (needless to say I love it, as I keep returning)! I typically do the Bikini Bootcamp, (which I prefer), but both programs are awesome. The instructors really make the retreat what it is. They each bring a unique and special energy to the retreat, paired with a genuine desire to guide, uplift and support you throughout the week. While I truly enjoy and appreciate each one of them for different reasons, this particular trip was especially highlighted by Ryan, (be sure to sign up for his ice bath, even if you *really* don't want to, and his jungle gym visit&nbsp;— if it's offered), and Sergio, (do NOT miss his dance classes, his infectious smile and energizing vibe are like nothing else I've experienced, his classes are such a joy to attend). In addition, the food is varied, healthy and delicious, the rooms are tranquil and beautifully decorated, the massage therapists are highly skilled and intuitive, and everyone on staff is friendly and accommodating. Highly recommend, and will definitely be back again :)</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-rnr">Restore &amp; Renew</div>
+    </div>
+
+    <!-- Amie H -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">AH</div>
+        <div>
+          <div class="review-meta-name">Amie H</div>
+          <div class="review-meta-retreat">Bikini Bootcamp &mdash; Jan 11&ndash;17</div>
+          <div class="review-meta-date">January 26, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">Amazing experience! The variety of classes was outstanding, with options that can be modified for all fitness levels. The instructors were truly top-notch&mdash;you could push yourself in class or unwind on the beach, depending on your mood. I especially loved HIIT with Ryan, dancing with Sergio, and boxing with Fernando. The food was delicious, with plenty of healthy options to choose from. The excursions were incredible&mdash;Jungle Gym, cenotes, ruins, and mangroves were all highlights. The cacao ceremony was absolutely worth it, and the Mayan clay with Yolanda was a beautiful experience. I was bummed there weren't enough people signed up for the temazcal, but everything else more than made up for it. Beautiful rooms, exceptional service, and an overall unforgettable stay. Highly recommend!</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+    <!-- Stephanie S -->
+    <div class="review-card" data-type="rnr">
+      <div class="review-header">
+        <div class="review-avatar">SS</div>
+        <div>
+          <div class="review-meta-name">Stephanie S</div>
+          <div class="review-meta-retreat">Restore and Renew &mdash; Jan 11&ndash;17</div>
+          <div class="review-meta-date">January 20, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">Great experience and value for money &mdash; will be back!</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-rnr">Restore &amp; Renew</div>
+    </div>
+
+    <!-- Alison R -->
+    <div class="review-card" data-type="rnr">
+      <div class="review-header">
+        <div class="review-avatar">AR</div>
+        <div>
+          <div class="review-meta-name">Alison R</div>
+          <div class="review-meta-retreat">Restore and Renew &mdash; Feb 1&ndash;07</div>
+          <div class="review-meta-date">February 17, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">Restore and Renew at Amansala exceeded all of my expectations. The beautifully appointed resort was so inviting in its natural, open air setting right on the glorious beach. The staff was warm, welcoming, talented and each brought a different perspective to a very well rounded agenda. You planned perfect days from watching the glorious sunrise sipping ginger tea, beach walk meditation, a strong combo of classes through the day, local excursions, and some relaxation and spa opportunities. The food was amazing! Healthy, substantial, delicious and satiable. And on top of that, it was incredible to connect so well with our group of 19+ from around the globe. I came home restored and relaxed indeed, with new found good habits and a wonderful group of new friends. I look forward to next year! Namaste.</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-rnr">Restore &amp; Renew</div>
+    </div>
+
+    <!-- Christine G -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">CG</div>
+        <div>
+          <div class="review-meta-name">Christine G</div>
+          <div class="review-meta-retreat">Bikini Bootcamp &mdash; Feb 22&ndash;27</div>
+          <div class="review-meta-date">March 1, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">As a lifelong lover of wellness, and a daughter of a dietitian and physician, I *thought* I had a DEEP knowledge of what good health means. But at age 53, some of those lessons started to fade away in that "Landslide" I've been wondering about (thank you Stevie Nicks!) that accompanies middle age. All of the blessings and lessons my parents taught me, combined with the experiences I've lived crashed together in a powerful way during my trip. This journey has helped me to remember how important it is to slow down, connect with human beings and be kind to others, even when the world is filled with chaos, division, fast food and social media. Walks and silent meditations combined with good food, ginger tea, dog antics and ocean breezes helped me rewire my own brain and reclaim my own thoughts and share them with best friends during beautifully prepared meals, yoga sessions, cardio classes, breathwork and so much more. Amansala is part of that mystical fascia that helps keep things together and makes the body stronger. Healing is not something you do in the gym or in the church, but rather, something you do when you remind yourself of your own self worth. Om, Santi, Santi, Santi. Namaste!</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+    <!-- April S -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">AS</div>
+        <div>
+          <div class="review-meta-name">April S</div>
+          <div class="review-meta-retreat">Bikini Bootcamp &mdash; Feb 27&ndash;March 04</div>
+          <div class="review-meta-date">March 13, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">Fantastic time all around. Everyone was so friendly and engaging. Food and accommodations were great! Definitely want to return.</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+    <!-- Amy F -->
+    <div class="review-card" data-type="rnr">
+      <div class="review-header">
+        <div class="review-avatar">AF</div>
+        <div>
+          <div class="review-meta-name">Amy F</div>
+          <div class="review-meta-retreat">Restore and Renew &mdash; March 9&ndash;15</div>
+          <div class="review-meta-date">March 22, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">It was a truly wonderful week. The location was beautiful. The food was fabulous. I felt so grateful for the service. The classes were energizing and challenging and there were lots of great day excursions that were so much fun. My only feedback is that if there isn't AC available during the day, the rooms MUST have fans. It was incredibly uncomfortable to be in the room with no AC. Thanks for an amazing week!</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-rnr">Restore &amp; Renew</div>
+    </div>
+
+    <!-- Paula F -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">PF</div>
+        <div>
+          <div class="review-meta-name">Paula F</div>
+          <div class="review-meta-retreat">Bikini Bootcamp &mdash; March 9&ndash;15</div>
+          <div class="review-meta-date">March 24, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">Had an amazing six-day experience doing the Bikini Boot Camp at Amansala. The instructors are all top notch, the food is delicious, and the overall vibe of the place always feels like magic.</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+    <!-- Amy R -->
+    <div class="review-card" data-type="rnr">
+      <div class="review-header">
+        <div class="review-avatar">AR</div>
+        <div>
+          <div class="review-meta-name">Amy R</div>
+          <div class="review-meta-retreat">Restore and Renew &mdash; March 26&ndash;April 01</div>
+          <div class="review-meta-date">April 10, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">I came needing a recharge and left restored and renewed as promised &hellip; it was everything it was described as and more. Wonderful people and the right amount of rest and work and play.</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-rnr">Restore &amp; Renew</div>
+    </div>
+
+    <!-- Sarah-Jayn S -->
+    <div class="review-card" data-type="bbc">
+      <div class="review-header">
+        <div class="review-avatar">SS</div>
+        <div>
+          <div class="review-meta-name">Sarah-Jayn S</div>
+          <div class="review-meta-retreat">Bikini Bootcamp &mdash; March 26&ndash;April 01</div>
+          <div class="review-meta-date">April 11, 2026</div>
+        </div>
+      </div>
+      <p class="review-text">This was everything I was looking for and more. A beautiful resort in a stunning location owned by a super caring and smart lady Melissa, offering twice a day yoga, beach walks, meditations, workouts, dancing, healing, massages, tarot, excursions, delicious food and great company with like minded others. It's a bootcamp but it isn't militant, more mindful and gentle, but effective and exciting. I loved it and am coming back next year, like many others. Thank you to all the gorgeous staff, teachers, trainers and gurus. The best experience I've had in years, and perfectly met my need of giving myself space, time, self-care, love and fitness. Thank you so very much. Sarah x</p>
+      <div class="review-stars">★★★★★</div>
+      <div class="review-badge badge-bbc">Bikini Bootcamp</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="reviews-cta">
+  <div class="reviews-cta-inner">
+    <h2>Ready to write your own story?</h2>
+    <p>Join us in Tulum and experience the transformation our guests keep coming back for.</p>
+    <a href="index.html#dates" class="cta-btn">View 2026 Dates</a>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('load', () => {
+  heroBg.classList.add('loaded');
+});
+
+function filterReviews(type, btn) {
+  document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.review-card').forEach(card => {
+    if (type === 'all' || card.dataset.type === type) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>

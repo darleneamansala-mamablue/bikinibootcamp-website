@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bikini Bootcamp at Amansala Tulum featured in The New York Times, Condé Nast Traveler, Vogue, ABC News, the Drew Barrymore Show, and more leading media outlets.">
+<meta name="keywords" content="Bikini Bootcamp press, Amansala media coverage, Tulum retreat news, wellness retreat featured, Condé Nast Tulum, New York Times Tulum">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Press & Media | Bikini Bootcamp in the News">
+<meta property="og:description" content="Bikini Bootcamp at Amansala Tulum featured in The New York Times, Condé Nast Traveler, Vogue, ABC News, the Drew Barrymore Show, and more leading media outlets.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/press">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Press & Media | Bikini Bootcamp in the News</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --sand: #f5efe6;
+  --sand-light: #faf7f2;
+  --driftwood: #b8a99a;
+  --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d;
+  --deep: #2c261e;
+  --ocean: #6bb5b5;
+  --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a;
+  --white: #ffffff;
+  --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif;
+  --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: var(--deep);
+  background: var(--sand);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── NAV ─── */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(44,38,30,0.92);
+  backdrop-filter: blur(12px);
+  transition: padding 0.3s;
+}
+.nav-logo { text-decoration: none; }
+.nav-logo img { height: 48px; width: auto; display: block; filter: brightness(0) invert(1); opacity: 0.9; }
+.nav-links {
+  display: flex; gap: 28px; list-style: none; align-items: center;
+}
+.nav-links a {
+  color: var(--white); text-decoration: none;
+  font-family: var(--font-body); font-size: 0.75rem;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  font-weight: 300; transition: opacity 0.3s;
+}
+.nav-links a:hover { opacity: 0.6; }
+.nav-links a.active { border-bottom: 1px solid var(--ocean); padding-bottom: 2px; }
+.nav-cta { background: var(--ocean) !important; padding: 10px 22px !important; font-weight: 400 !important; }
+
+/* dropdown */
+.nav-dropdown { position: relative; }
+.nav-dropdown > a { display: flex; align-items: center; gap: 5px; }
+.nav-dropdown > a::after { content: '▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6b5a48;
+  backdrop-filter: blur(12px);
+  min-width: 140px;
+  padding: 12px 0 8px 0;
+  z-index: 200;
+}
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+  opacity: 0.8;
+}
+.dropdown-menu a:hover { opacity: 1; }
+.dropdown-menu a.active { opacity: 1; border-bottom: none; color: var(--ocean-light); }
+
+.mobile-toggle {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; background: none; border: none; padding: 4px;
+}
+.mobile-toggle span { display: block; width: 24px; height: 1.5px; background: #fff; }
+.nav-links.show {
+  display: flex !important; flex-direction: column;
+  position: fixed; inset: 0;
+  background: #6b5a48;
+  justify-content: center; align-items: center; gap: 28px; z-index: 99;
+}
+.nav-links.show a { font-size: 1rem; }
+@media(max-width:900px){
+  .nav-links { display: none; }
+  .mobile-toggle { display: flex; }
+}
+
+/* ─── HERO ─── */
+.hero {
+  padding: 160px 60px 100px;
+  background: var(--deep);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: url('mothersday-images/aerial-resort.jpg') center/cover no-repeat;
+  opacity: 0.18;
+}
+.hero-content { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+.hero-label {
+  font-family: var(--font-body);
+  font-size: 0.65rem; letter-spacing: 0.45em;
+  text-transform: uppercase; color: var(--ocean-light);
+  font-weight: 400; margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: var(--font-elegant);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400; font-style: italic;
+  color: var(--white); line-height: 1.1; margin-bottom: 20px;
+}
+.hero p {
+  font-family: var(--font-elegant);
+  font-size: 1.1rem; font-style: italic;
+  font-weight: 300; color: rgba(255,255,255,0.65);
+  line-height: 1.75; max-width: 520px; margin: 0 auto;
+}
+
+/* ─── SHARED SECTION STYLES ─── */
+.section-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.65rem; letter-spacing: 0.45em;
+  text-transform: uppercase; color: var(--ocean-deep);
+  font-weight: 400; margin-bottom: 16px;
+}
+.section-headline {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+  font-weight: 400; font-style: italic;
+  color: var(--deep); line-height: 1.1; margin-bottom: 24px;
+}
+.section-divider {
+  width: 48px; height: 1px;
+  background: var(--driftwood); margin-bottom: 48px;
+}
+
+/* ─── PRESS COVERAGE ─── */
+.press-section {
+  padding: 100px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.press-intro {
+  font-family: var(--font-body);
+  font-size: 1rem; font-weight: 300;
+  color: var(--earth); line-height: 1.85;
+  max-width: 640px; margin-bottom: 60px;
+}
+
+/* Publication name blocks */
+.press-pubs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #ddd6cc;
+  border: 1px solid #ddd6cc;
+  margin-bottom: 60px;
+}
+.press-pub-item {
+  background: var(--sand);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.press-pub-name {
+  font-family: var(--font-block);
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--deep);
+  line-height: 1.2;
+}
+.press-pub-type {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--driftwood-dark);
+  font-weight: 300;
+}
+
+/* PR link */
+.press-pr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--deep);
+  text-decoration: none;
+  padding: 16px 36px;
+  border: 1px solid var(--deep);
+  transition: all 0.3s;
+}
+.press-pr-link:hover { background: var(--deep); color: #fff; }
+
+/* ─── WHO'S BEEN HERE ─── */
+.whos-been {
+  background: var(--deep);
+  padding: 100px 60px;
+}
+.whos-inner { max-width: 1100px; margin: 0 auto; }
+.whos-inner .section-eyebrow { color: var(--ocean-light); }
+.whos-inner .section-headline { color: var(--white); }
+.whos-inner .section-divider { background: rgba(255,255,255,0.25); }
+
+.whos-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 72px;
+  align-items: start;
+  margin-top: 48px;
+}
+.whos-photo img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.whos-photo-caption {
+  margin-top: 14px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.45);
+  text-transform: uppercase;
+}
+
+.whos-names { padding-top: 4px; }
+.whos-names-intro {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.9;
+  margin-bottom: 44px;
+  max-width: 440px;
+}
+
+.celebrity-list { list-style: none; }
+.celebrity-list li {
+  font-family: var(--font-elegant);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--white);
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  line-height: 1;
+}
+.celebrity-list li::before {
+  content: '';
+  width: 28px; height: 1px;
+  background: var(--ocean);
+  flex-shrink: 0;
+}
+.celebrity-list li.more {
+  font-style: italic;
+  color: rgba(255,255,255,0.4);
+  font-size: 1.05rem;
+  border-bottom: none;
+  padding-top: 22px;
+}
+
+/* ─── BOOK CTA ─── */
+.press-cta {
+  padding: 100px 60px;
+  text-align: center;
+  background: var(--cream);
+}
+.press-cta h2 {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-weight: 400; font-style: italic;
+  color: var(--deep); margin-bottom: 18px; line-height: 1.2;
+}
+.press-cta p {
+  font-family: var(--font-body);
+  font-size: 1rem; font-weight: 300;
+  color: var(--earth); line-height: 1.8;
+  max-width: 480px; margin: 0 auto 36px;
+}
+.press-cta a {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.72rem; letter-spacing: 0.3em;
+  text-transform: uppercase; font-weight: 400;
+  padding: 16px 48px; background: var(--deep);
+  color: #fff; text-decoration: none; transition: background 0.3s;
+}
+.press-cta a:hover { background: var(--earth); }
+
+/* ─── FADE UP ─── */
+.fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-up.visible { opacity: 1; transform: none; }
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:900px){
+  .whos-grid { grid-template-columns: 1fr; gap: 40px; }
+  .press-pubs { grid-template-columns: repeat(2, 1fr); }
+}
+@media(max-width:860px){
+  .hero { padding: 130px 32px 80px; }
+  .press-section { padding: 72px 32px; }
+  .whos-been { padding: 72px 32px; }
+  .press-cta { padding: 72px 32px; }
+}
+@media(max-width:600px){
+  .hero { padding: 120px 24px 64px; }
+  .press-section, .whos-been, .press-cta { padding: 60px 24px; }
+  .press-pubs { grid-template-columns: 1fr; }
+}
+footer { padding: 44px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: 'Archetype Bayer Universal', 'Futura', sans-serif; font-size: 1.1rem; color: #ffffff; opacity: 0.75; margin-bottom: 10px; display: block; }
+footer p { font-size: 0.68rem; color: #ffffff; opacity: 0.65; letter-spacing: 0.12em; font-weight: 200; }
+footer a { color: #6bb5b5; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="index.html#experience">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html" class="active">Press</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-label">Bikini Bootcamp · Amansala · Tulum</div>
+    <h1>Press &amp; Notable Guests</h1>
+    <p>Over two decades of media coverage and a guest list that reads like a Hollywood directory.</p>
+  </div>
+</section>
+
+<!-- PRESS COVERAGE -->
+<section class="press-section fade-up">
+  <div class="section-eyebrow">In the Media</div>
+  <div class="section-headline">Press Coverage</div>
+  <div class="section-divider"></div>
+  <p class="press-intro">Bikini Bootcamp has been featured in some of the world's most respected publications — from the New York Times to Vogue. Explore our full press archive and media relations below.</p>
+
+
+  <div class="press-pubs">
+    <div class="press-pub-item">
+      <div class="press-pub-name">The New York Times</div>
+      <div class="press-pub-type">Newspaper</div>
+    </div>
+    <div class="press-pub-item">
+      <div class="press-pub-name">Condé Nast Traveler</div>
+      <div class="press-pub-type">Travel &amp; Lifestyle</div>
+    </div>
+    <div class="press-pub-item">
+      <div class="press-pub-name">Vogue</div>
+      <div class="press-pub-type">Fashion &amp; Culture</div>
+    </div>
+    <div class="press-pub-item">
+      <div class="press-pub-name">ABC News</div>
+      <div class="press-pub-type">Broadcast</div>
+    </div>
+    <div class="press-pub-item">
+      <div class="press-pub-name">People</div>
+      <div class="press-pub-type">Entertainment</div>
+    </div>
+    <div class="press-pub-item">
+      <div class="press-pub-name">Harper's Bazaar</div>
+      <div class="press-pub-type">Fashion &amp; Beauty</div>
+    </div>
+  </div>
+
+  <a href="https://www.amansala.com/personal-relations" target="_blank" rel="noopener" class="press-pr-link">
+    View Full Press &amp; PR Archive &rarr;
+  </a>
+</section>
+
+<!-- WHO'S BEEN HERE -->
+<section class="whos-been fade-up">
+  <div class="whos-inner">
+    <div class="section-eyebrow">Notable Guests</div>
+    <div class="section-headline">Who's Been Here</div>
+    <div class="section-divider"></div>
+
+    <div class="whos-grid">
+
+      <div class="whos-photo">
+        <img src="about-images/demi-moore.webp" alt="Melissa Perlman with Demi Moore at Amansala">
+        <p class="whos-photo-caption">Melissa Perlman with Demi Moore at Amansala, Tulum</p>
+      </div>
+
+      <div class="whos-names">
+        <p class="whos-names-intro">Back to Basics with style and comfort for people from all walks of life. We are honored to have been chosen by those who can go anywhere in the world and wound up with us at Bikini Bootcamp for a transformation stay.</p>
+        <ul class="celebrity-list">
+          <li>Demi Moore</li>
+          <li>Drew Barrymore</li>
+          <li>Sienna Miller</li>
+          <li>Cameron Diaz</li>
+          <li>Reese Witherspoon</li>
+          <li>Linda Evangelista</li>
+          <li>Gerard Butler</li>
+          <li class="more">…and many more</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="press-cta fade-up">
+  <h2>Join the legacy</h2>
+  <p>Be part of a retreat that has shaped lives — and made headlines — for over two decades.</p>
+  <a href="index.html#dates">View Retreat Dates</a>
+</section>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40));
+
+// Fade up
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+
+<!-- BOOK NOW CTA -->
+<div style="background:#6bb5b5;padding:32px 40px;text-align:center;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;">
+  <span style="font-family:Oswald,sans-serif;font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:rgba(255,255,255,0.85);">2026 Retreats &nbsp;&middot;&nbsp; Limited Availability</span>
+  <a href="index.html#dates" style="display:inline-block;padding:11px 32px;background:#fff;color:#2c261e;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:500;border-radius:50px;white-space:nowrap;">Book Now &rarr;</a>
+  <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" style="display:inline-block;padding:11px 32px;border:1px solid rgba(255,255,255,0.6);color:#fff;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:300;border-radius:50px;white-space:nowrap;">Have Questions?</a>
+</div>
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+</body>
+</html>

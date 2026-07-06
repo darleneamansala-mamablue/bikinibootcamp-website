@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Trending Health Foods for Summer 2026 | Bikini Bootcamp Blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+:root {
+  --sand:#f5efe6; --sand-light:#faf7f2; --driftwood:#b8a99a; --driftwood-dark:#8c7e6f;
+  --earth:#5c4f3d; --deep:#2c261e; --ocean:#6bb5b5; --ocean-light:#a3d5d5;
+  --ocean-deep:#3d8a8a; --cream:#f0ebe2; --white:#ffffff;
+  --font-brush:'Archetype Bayer Universal','Futura',sans-serif;
+  --font-block:'Oswald',sans-serif;
+  --font-body:'Jost',sans-serif;
+  --font-elegant:'Cormorant Garamond',serif;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-weight: 300; color: var(--deep); background: var(--sand); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 18px 36px; display: flex; justify-content: space-between; align-items: center; background: rgba(44,38,30,0.92); backdrop-filter: blur(12px); transition: padding 0.3s ease; }
+.nav.scrolled { padding: 12px 36px; }
+.nav-logo { text-decoration: none; }
+.nav-logo-img { height: 48px; width: auto; display: block; filter: brightness(0) invert(1); opacity: 0.9; transition: opacity 0.3s; }
+.nav-logo-img:hover { opacity: 0.7; }
+.nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+.nav-links a { color: var(--white); text-decoration: none; font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 300; transition: opacity 0.3s; }
+.nav-links a:hover { opacity: 0.6; }
+.nav-links a.active { opacity: 1; border-bottom: 1px solid var(--ocean); padding-bottom: 2px; }
+.nav-cta { background: var(--ocean) !important; padding: 10px 22px !important; font-weight: 400 !important; }
+.mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 101; }
+.mobile-toggle span { width: 24px; height: 1.5px; background: var(--white); transition: 0.3s; }
+.nav-links.show { display: flex !important; flex-direction: column; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #6b5a48; justify-content: center; align-items: center; gap: 36px; z-index: 99; }
+.nav-links.show a { font-size: 1.1rem; letter-spacing: 0.3em; }
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: #6b5a48; backdrop-filter: blur(12px); min-width: 130px; padding: 12px 0 8px 0; z-index: 200; }
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.65rem; letter-spacing: 0.2em; white-space: nowrap; color: rgba(255,255,255,0.8); text-decoration: none; font-family: var(--font-body); text-transform: uppercase; font-weight: 300; }
+.dropdown-menu a:hover { color: #fff; }
+@media (max-width: 600px) { .nav { padding: 14px 20px; } .nav-links { display: none; } .mobile-toggle { display: flex; } }
+.article-hero { position: relative; height: 65vh; min-height: 480px; display: flex; align-items: flex-end; overflow: hidden; }
+.article-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.article-hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(44,38,30,0.2) 0%, rgba(44,38,30,0.0) 30%, rgba(44,38,30,0.85) 100%); }
+.article-hero-content { position: relative; z-index: 2; padding: 0 60px 56px; max-width: 860px; }
+.article-category { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--ocean-light); margin-bottom: 14px; }
+.article-title { font-family: var(--font-elegant); font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 300; font-style: italic; color: #fff; line-height: 1.15; margin-bottom: 18px; }
+.article-meta { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.65); }
+.article-body { max-width: 740px; margin: 0 auto; padding: 72px 40px 80px; }
+.article-body h2 { font-family: var(--font-elegant); font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 400; font-style: italic; color: var(--deep); margin: 48px 0 16px; line-height: 1.25; }
+.article-body h3 { font-family: var(--font-block); font-size: 0.82rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--earth); margin: 32px 0 12px; }
+.article-body p { font-family: var(--font-body); font-size: 1.02rem; font-weight: 300; color: var(--earth); line-height: 1.85; margin-bottom: 20px; }
+.article-body ul, .article-body ol { margin: 0 0 24px 24px; }
+.article-body li { font-family: var(--font-body); font-size: 1rem; font-weight: 300; color: var(--earth); line-height: 1.75; margin-bottom: 8px; }
+.article-body strong { font-weight: 500; color: var(--deep); }
+.recipe-box { background: var(--cream); border-left: 3px solid var(--ocean); padding: 28px 32px; margin: 36px 0; }
+.recipe-box h3 { font-family: var(--font-block); font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ocean-deep); margin-bottom: 14px; }
+.recipe-box p, .recipe-box li { font-size: 0.95rem; }
+.article-cta-box { margin-top: 64px; padding: 48px 40px; background: var(--deep); text-align: center; }
+.article-cta-box p { font-family: var(--font-elegant); font-size: 1.15rem; font-style: italic; color: rgba(255,255,255,0.8); margin-bottom: 28px; }
+.article-cta-btn { display: inline-block; font-family: var(--font-block); font-size: 0.72rem; letter-spacing: 0.32em; text-transform: uppercase; padding: 14px 36px; background: var(--ocean); color: #fff; text-decoration: none; transition: background 0.3s; margin-bottom: 20px; }
+.article-cta-btn:hover { background: var(--ocean-deep); }
+.article-back-link { display: block; font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.5); text-decoration: none; margin-top: 16px; transition: color 0.3s; }
+.article-back-link:hover { color: rgba(255,255,255,0.85); }
+@media (max-width: 600px) { .article-hero-content { padding: 0 24px 40px; } .article-body { padding: 48px 24px 60px; } .article-cta-box { padding: 36px 24px; } }
+footer { padding: 44px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: 'Archetype Bayer Universal','Futura',sans-serif; font-size: 1.1rem; color: #ffffff; opacity: 0.75; margin-bottom: 10px; display: block; }
+footer p { font-size: 0.68rem; color: #ffffff; opacity: 0.65; letter-spacing: 0.12em; font-weight: 200; }
+footer a { color: #6bb5b5; text-decoration: none; }
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" class="nav-logo-img"/>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="index.html#experience">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<section class="article-hero">
+  <div class="article-hero-bg" style="background-image:url('img-fruit.jpg');"></div>
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content">
+    <div class="article-category">Nutrition</div>
+    <h1 class="article-title">Top Trending Health Foods for Summer 2026</h1>
+    <div class="article-meta">Darlene Sparling &nbsp;·&nbsp; July 12, 2025</div>
+  </div>
+</section>
+
+<article class="article-body">
+  <p>Summer 2026 is bringing a wave of exciting wellness foods that blend ancient healing traditions with cutting-edge nutrition. At Bikini Bootcamp, we're always evolving our menus to reflect what's fresh, functional, and genuinely nourishing — and this season's trends are ones we're particularly excited about.</p>
+
+  <h2>Six Foods Defining Wellness This Summer</h2>
+
+  <h3>1. Sea Moss Everything</h3>
+  <p>Rich in iodine, magnesium, and iron, sea moss has become a staple for hormonal balance and skin health. We're incorporating it into morning smoothies and frozen treats — a mineral boost that genuinely tastes like a tropical indulgence.</p>
+
+  <h3>2. Tropical Superfruits</h3>
+  <p>Lucuma, guava, dragon fruit, and golden berries are stepping in where acai left off. High in antioxidants and anti-inflammatory compounds, these fruits thrive in the Yucatán climate and feature prominently in our breakfast spreads.</p>
+
+  <h3>3. Adaptogenic Greens</h3>
+  <p>Moringa and watercress are the new kale — and with good reason. These adaptogenic greens support detoxification, energy levels, and digestive health in ways that conventional leafy greens can't match.</p>
+
+  <h3>4. Plant-Based Electrolytes</h3>
+  <p>We've been saying goodbye to sugary sports drinks for years. This summer, coconut water, watermelon juice, and cucumber-lime infusions are the hydration heroes keeping our guests energized through every workout and beach session.</p>
+
+  <h3>5. Sprouted Proteins &amp; Legumes</h3>
+  <p>Sprouted chickpeas, lentils, and quinoa offer improved digestibility and dramatically higher nutrient bioavailability than their unsprouted counterparts. They're a protein-forward, plant-based staple at every Bootcamp meal.</p>
+
+  <h3>6. Herbal Ice Teas with Benefits</h3>
+  <p>Functional teas featuring ashwagandha for stress, tulsi for immunity, hibiscus for circulation, and chamomile for sleep are replacing afternoon juice. Cold-brewed and served over ice, they're a ritual our guests look forward to every day.</p>
+
+  <div class="recipe-box">
+    <h3>Featured Recipe: Moringa Detox Salad</h3>
+    <p><strong>Ingredients:</strong> Moringa leaves, cucumber, fresh mint, pumpkin seeds, lime juice, tahini, honey, sea salt.</p>
+    <p><strong>Instructions:</strong> Whisk together tahini, lime juice, honey, and a pinch of sea salt to make the dressing. Toss with moringa leaves, sliced cucumber, and mint. Top with pumpkin seeds. Chill for 10 minutes before serving.</p>
+  </div>
+
+  <p>Wellness is delicious when it's done right. Come taste these ingredients in their freshest form — grown locally, prepared with intention, and served with the warmth that makes Amansala feel like home.</p>
+
+  <div class="article-cta-box">
+    <p>Ready to experience this firsthand? Join us in Tulum.</p>
+    <a href="index.html#dates" class="article-cta-btn">View Retreat Dates</a>
+    <a href="blog.html" class="article-back-link">← Back to Journal</a>
+  </div>
+</article>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 40); });
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

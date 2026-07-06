@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experience Gallery — Amansala</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Nunito:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --linen:     #f7f2ea;
+  --linen-mid: #efe8db;
+  --clay:      #c4a882;
+  --clay-dark: #9e7e5a;
+  --earth:     #4a3c2e;
+  --earth-mid: #7a6450;
+  --sand:      #e8dece;
+  --white:     #fdfaf5;
+  --deep:      #2c261e;
+  --driftwood: #b8a99a;
+  --driftwood-dark: #8c7e6f;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif;
+  --font-body:  'Jost', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--linen);
+  color: var(--earth);
+  -webkit-font-smoothing: antialiased;
+  font-weight: 300;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(247,242,234,0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(196,168,130,0.25);
+}
+.nav-logo { text-decoration: none; }
+.nav-logo img { height: 48px; width: auto; display: block; opacity: 0.9; }
+.nav-back {
+  font-family: var(--font-block);
+  font-size: 0.58rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--earth-mid);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
+}
+.nav-back:hover { color: var(--earth); }
+.nav-back svg { width: 14px; height: 14px; }
+
+/* ── GALLERY GRID ── */
+.gallery-section {
+  padding: 64px 40px 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.gallery-label {
+  font-family: var(--font-block);
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--clay-dark);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--linen-mid);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 56px;
+}
+.gallery-item {
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  background: var(--linen-mid);
+}
+.gallery-item.tall {
+  aspect-ratio: 3/4;
+}
+.gallery-item.portrait {
+  aspect-ratio: 3/4;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+.gallery-item:hover img { transform: scale(1.04); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--earth);
+  padding: 32px 40px;
+  text-align: center;
+  font-family: var(--font-block);
+  font-size: 0.55rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+
+@media (max-width: 900px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-section { padding: 48px 24px 64px; }
+}
+@media (max-width: 560px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+footer { padding: 44px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: 'Archetype Bayer Universal', 'Futura', sans-serif; font-size: 1.1rem; color: #ffffff; opacity: 0.75; margin-bottom: 10px; display: block; }
+footer p { font-size: 0.68rem; color: #ffffff; opacity: 0.65; letter-spacing: 0.12em; font-weight: 200; }
+footer a { color: #6bb5b5; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp at Amansala">
+  </a>
+  <a href="typical-day.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Back to Experience
+  </a>
+</nav>
+
+<!-- HERO -->
+<div style="height:90vh;min-height:620px;overflow:hidden;position:relative;">
+  <img src="hero-experience.jpg" alt="Bikini Bootcamp experience at Amansala" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+  <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(44,38,30,0.55) 0%,rgba(44,38,30,0.05) 60%);"></div>
+  <div style="position:absolute;bottom:0;left:0;padding:0 64px 56px;">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" style="height:56px;width:auto;display:block;margin-bottom:18px;opacity:0.92;">
+    <span style="font-family:var(--font-block);font-size:0.6rem;letter-spacing:0.32em;text-transform:uppercase;color:var(--clay);display:block;margin-bottom:12px;">Amansala · Tulum, Mexico</span>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(3rem,6vw,5rem);font-weight:300;font-style:italic;color:var(--white);line-height:1.05;">Experience Gallery</h1>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery-section">
+
+  <!-- Beach & Outdoor -->
+  <div class="gallery-label">Beach &amp; Outdoor</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-01.jpg" alt="Beach at Amansala"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-02.jpg" alt="Tulum beach"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-03.jpg" alt="Beach yoga at sunrise"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-04.jpg" alt="Beachfront morning"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-22.jpg" alt="Terrace beachfront"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-23.jpg" alt="Sunset fitness"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-25.jpg" alt="Beach scene"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-27.jpg" alt="Tulum coast"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-28.jpg" alt="Beachside moment"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-29.jpg" alt="Ocean view"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-30.jpg" alt="Beachfront yoga retreat"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-36.jpg" alt="Walking along the shore"></div>
+  </div>
+
+  <!-- Classes & Movement -->
+  <div class="gallery-label">Classes &amp; Movement</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-08.jpg" alt="Pilates class"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-14.jpg" alt="Dance fitness class"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-21.jpg" alt="Pilates on the beach"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-24.jpg" alt="Yoga in the shala"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-26.jpg" alt="Yoga class"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-32.jpg" alt="Fitness class"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-33.jpg" alt="Grande shala yoga"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-37.jpg" alt="Meditation class"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-38.jpg" alt="Vinyasa yoga"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-06.jpg" alt="Group pilates"></div>
+  </div>
+
+  <!-- Wellness & Rituals -->
+  <div class="gallery-label">Wellness &amp; Rituals</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-09.jpg" alt="Temazcal ceremony"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-11.jpg" alt="Wellness at Amansala"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-12.jpg" alt="Spa and wellness"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-13.jpg" alt="Wellness ritual"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-34.jpg" alt="Serene yoga retreat"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-35.jpg" alt="Tropical spa retreat"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-07.jpg" alt="Balcony ocean view"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-15.jpg" alt="Wellness moment"></div>
+  </div>
+
+  <!-- Life at Amansala -->
+  <div class="gallery-label">Life at Amansala</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-05.jpg" alt="Beach bed group"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-10.jpg" alt="Pool time at Amansala"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-16.jpg" alt="Life at the resort"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-17.jpg" alt="Guest portrait"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-18.jpg" alt="Daily life"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-19.jpg" alt="Community moments"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-20.jpg" alt="Amansala community"></div>
+    <div class="gallery-item"><img loading="lazy" src="exp-gallery-31.jpg" alt="Life at Amansala"></div>
+  </div>
+
+</div>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+
+<!-- BOOK NOW CTA -->
+<div style="background:#6bb5b5;padding:32px 40px;text-align:center;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;">
+  <span style="font-family:Oswald,sans-serif;font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:rgba(255,255,255,0.85);">2026 Retreats &nbsp;&middot;&nbsp; Limited Availability</span>
+  <a href="index.html#dates" style="display:inline-block;padding:11px 32px;background:#fff;color:#2c261e;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:500;border-radius:50px;white-space:nowrap;">Book Now &rarr;</a>
+  <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" style="display:inline-block;padding:11px 32px;border:1px solid rgba(255,255,255,0.6);color:#fff;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:300;border-radius:50px;white-space:nowrap;">Have Questions?</a>
+</div>
+</body>
+</html>

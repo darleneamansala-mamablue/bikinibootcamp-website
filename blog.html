@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore wellness guides, fitness tips, Tulum travel inspiration, healthy recipes, and retreat stories on the Bikini Bootcamp journal.">
+<meta name="keywords" content="wellness blog, Tulum travel tips, fitness retreat blog, yoga wellness tips, Bikini Bootcamp blog, healthy living Tulum">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Journal & Blog | Bikini Bootcamp Wellness & Tulum Tips">
+<meta property="og:description" content="Explore wellness guides, fitness tips, Tulum travel inspiration, healthy recipes, and retreat stories on the Bikini Bootcamp journal.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/blog">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Journal & Blog | Bikini Bootcamp Wellness & Tulum Tips</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+:root {
+  --sand:#f5efe6; --sand-light:#faf7f2; --driftwood:#b8a99a; --driftwood-dark:#8c7e6f;
+  --earth:#5c4f3d; --deep:#2c261e; --ocean:#6bb5b5; --ocean-light:#a3d5d5;
+  --ocean-deep:#3d8a8a; --cream:#f0ebe2; --white:#ffffff;
+  --font-brush:'Archetype Bayer Universal','Futura',sans-serif;
+  --font-block:'Oswald',sans-serif;
+  --font-body:'Jost',sans-serif;
+  --font-elegant:'Cormorant Garamond',serif;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-weight: 300; color: var(--deep); background: var(--sand); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* NAV */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 18px 36px; display: flex; justify-content: space-between; align-items: center; background: rgba(44,38,30,0.92); backdrop-filter: blur(12px); transition: padding 0.3s ease; }
+.nav.scrolled { padding: 12px 36px; }
+.nav-logo { text-decoration: none; }
+.nav-logo-img { height: 48px; width: auto; display: block; filter: brightness(0) invert(1); opacity: 0.9; transition: opacity 0.3s; }
+.nav-logo-img:hover { opacity: 0.7; }
+.nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+.nav-links a { color: var(--white); text-decoration: none; font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 300; transition: opacity 0.3s; }
+.nav-links a:hover { opacity: 0.6; }
+.nav-links a.active { opacity: 1; border-bottom: 1px solid var(--ocean); padding-bottom: 2px; }
+.nav-cta { background: var(--ocean) !important; padding: 10px 22px !important; font-weight: 400 !important; }
+.mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 101; }
+.mobile-toggle span { width: 24px; height: 1.5px; background: var(--white); transition: 0.3s; }
+.nav-links.show { display: flex !important; flex-direction: column; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #6b5a48; justify-content: center; align-items: center; gap: 36px; z-index: 99; }
+.nav-links.show a { font-size: 1.1rem; letter-spacing: 0.3em; }
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: #6b5a48; backdrop-filter: blur(12px); min-width: 130px; padding: 12px 0 8px 0; z-index: 200; }
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.65rem; letter-spacing: 0.2em; white-space: nowrap; color: rgba(255,255,255,0.8); text-decoration: none; font-family: var(--font-body); text-transform: uppercase; font-weight: 300; }
+.dropdown-menu a:hover { color: #fff; }
+@media (max-width: 600px) { .nav { padding: 14px 20px; } .nav-links { display: none; } .mobile-toggle { display: flex; } }
+
+/* HERO */
+.blog-hero { position: relative; height: 62vh; min-height: 420px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.blog-hero-bg { position: absolute; inset: 0; background-image: url('hero-experience.jpg'); background-size: cover; background-position: center; opacity: 0.12; }
+.blog-hero-overlay { position: absolute; inset: 0; background: var(--deep); }
+.blog-hero-content { position: relative; z-index: 2; text-align: center; padding: 0 24px; }
+.blog-hero-eyebrow { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.5em; text-transform: uppercase; color: var(--ocean-light); margin-bottom: 22px; display: block; }
+.blog-hero-title { font-family: var(--font-elegant); font-size: clamp(3.5rem, 8vw, 7rem); font-weight: 300; font-style: italic; color: var(--white); line-height: 1.05; margin-bottom: 22px; }
+.blog-hero-subtitle { font-family: var(--font-body); font-size: 1rem; font-weight: 200; color: rgba(255,255,255,0.6); letter-spacing: 0.08em; max-width: 520px; margin: 0 auto; line-height: 1.7; }
+
+/* CATEGORY TAGS */
+.tag { display: inline-block; font-family: var(--font-block); font-size: 0.58rem; letter-spacing: 0.35em; text-transform: uppercase; padding: 4px 10px; color: #fff; margin-bottom: 14px; }
+.tag-wellness { background: var(--ocean); }
+.tag-fitness { background: var(--earth); }
+.tag-nutrition { background: #5a7a52; }
+.tag-retreats { background: var(--driftwood-dark); }
+.tag-programs { background: var(--ocean-deep); }
+
+/* FEATURED POST */
+.blog-section { max-width: 1200px; margin: 0 auto; padding: 80px 40px 40px; }
+.section-label { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.5em; text-transform: uppercase; color: var(--driftwood-dark); margin-bottom: 36px; display: block; }
+.featured-card { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--white); overflow: hidden; box-shadow: 0 8px 48px rgba(44,38,30,0.10); margin-bottom: 80px; text-decoration: none; transition: box-shadow 0.3s; }
+.featured-card:hover { box-shadow: 0 16px 64px rgba(44,38,30,0.18); }
+.featured-card-img { position: relative; overflow: hidden; min-height: 420px; }
+.featured-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
+.featured-card:hover .featured-card-img img { transform: scale(1.04); }
+.featured-card-body { padding: 56px 52px; display: flex; flex-direction: column; justify-content: center; }
+.featured-card-body .tag { margin-bottom: 18px; }
+.featured-card-title { font-family: var(--font-elegant); font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 300; font-style: italic; color: var(--deep); line-height: 1.2; margin-bottom: 18px; }
+.featured-card-excerpt { font-family: var(--font-body); font-size: 1rem; font-weight: 300; color: var(--earth); line-height: 1.75; margin-bottom: 28px; }
+.featured-card-meta { font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--driftwood); margin-bottom: 28px; }
+.featured-card-link { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ocean-deep); text-decoration: none; transition: color 0.3s; }
+.featured-card-link:hover { color: var(--deep); }
+
+/* GRID */
+.grid-label { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.5em; text-transform: uppercase; color: var(--driftwood-dark); margin-bottom: 36px; display: block; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.blog-card { background: var(--white); overflow: hidden; box-shadow: 0 4px 24px rgba(44,38,30,0.07); transition: box-shadow 0.3s, transform 0.3s; text-decoration: none; display: flex; flex-direction: column; }
+.blog-card:hover { box-shadow: 0 12px 48px rgba(44,38,30,0.14); transform: translateY(-3px); }
+.blog-card-img { overflow: hidden; aspect-ratio: 16/10; }
+.blog-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.blog-card:hover .blog-card-img img { transform: scale(1.05); }
+.blog-card-body { padding: 28px 28px 32px; flex: 1; display: flex; flex-direction: column; }
+.blog-card-title { font-family: var(--font-elegant); font-size: 1.22rem; font-weight: 400; font-style: italic; color: var(--deep); line-height: 1.3; margin-bottom: 10px; }
+.blog-card-excerpt { font-family: var(--font-body); font-size: 0.88rem; font-weight: 300; color: var(--earth); line-height: 1.7; margin-bottom: 16px; flex: 1; }
+.blog-card-meta { font-family: var(--font-block); font-size: 0.58rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--driftwood); margin-bottom: 18px; }
+.blog-card-link { font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ocean-deep); text-decoration: none; margin-top: auto; transition: color 0.3s; }
+.blog-card-link:hover { color: var(--deep); }
+
+/* FOOTER */
+footer { padding: 44px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: 'Archetype Bayer Universal','Futura',sans-serif; font-size: 1.1rem; color: #ffffff; opacity: 0.75; margin-bottom: 10px; display: block; }
+footer p { font-size: 0.68rem; color: #ffffff; opacity: 0.65; letter-spacing: 0.12em; font-weight: 200; }
+footer a { color: #6bb5b5; text-decoration: none; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .featured-card { grid-template-columns: 1fr; }
+  .featured-card-img { min-height: 280px; }
+  .featured-card-body { padding: 36px 32px; }
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .blog-section { padding: 60px 20px 40px; }
+  .blog-grid { grid-template-columns: 1fr; gap: 24px; }
+  .featured-card-body { padding: 28px 24px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" class="nav-logo-img"/>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="index.html#experience">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="blog-hero">
+  <div class="blog-hero-overlay"></div>
+  <div class="blog-hero-bg"></div>
+  <div class="blog-hero-content">
+    <span class="blog-hero-eyebrow">Bikini Bootcamp at Amansala</span>
+    <h1 class="blog-hero-title">Journal</h1>
+    <p class="blog-hero-subtitle">Wellness wisdom, retreat stories &amp; healthy living from Tulum</p>
+  </div>
+</section>
+
+<!-- FEATURED POST -->
+<div class="blog-section">
+  <span class="section-label">Featured</span>
+  <a href="blog-health-foods-2026.html" class="featured-card">
+    <div class="featured-card-img">
+      <img src="img-fruit.jpg" alt="Top Trending Health Foods for Summer 2026">
+    </div>
+    <div class="featured-card-body">
+      <span class="tag tag-nutrition">Nutrition</span>
+      <h2 class="featured-card-title">Top Trending Health Foods for Summer 2026</h2>
+      <p class="featured-card-excerpt">Six wellness foods transforming retreat menus this summer — from sea moss to adaptogenic greens. Summer 2026 is bringing a wave of exciting wellness foods that blend ancient healing traditions with cutting-edge nutrition.</p>
+      <div class="featured-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; July 12, 2025</div>
+      <span class="featured-card-link">Read More &rarr;</span>
+    </div>
+  </a>
+
+  <!-- GRID -->
+  <span class="grid-label">From the Journal</span>
+  <div class="blog-grid">
+
+    <a href="blog-best-mothers-day-gift.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/beach-woman.jpg" alt="Give the Gift of Wellness"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-retreats">Retreats</span>
+        <h3 class="blog-card-title">Give the Gift of Wellness: Retreat to Tulum with Your Mom</h3>
+        <p class="blog-card-excerpt">A retreat together is not just a vacation. It's a celebration of love, sisterhood, and wellness.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; April 16, 2025</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-biohacking-bootcamp.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-circuit.jpg" alt="Introducing the New Biohacking Bootcamp"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-programs">Programs</span>
+        <h3 class="blog-card-title">Introducing the New Biohacking Bootcamp at Amansala</h3>
+        <p class="blog-card-excerpt">Optimize your body and mind through science-backed biohacking techniques in the heart of Tulum.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; August 28, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-body-positivity-journey.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/yoga-class.jpg" alt="Celebrate Your Progress"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">Celebrate Your Progress &amp; Embrace a Positive Body Image</h3>
+        <p class="blog-card-excerpt">Every body is unique. Bikini Bootcamp is a space where you rediscover your authentic self.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; August 27, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-womens-wellness-retreats.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/pool-ocean.jpg" alt="Women's Wellness Retreats in Mexico"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-retreats">Retreats</span>
+        <h3 class="blog-card-title">Experience Transformation at a Women's Wellness Retreat in Mexico</h3>
+        <p class="blog-card-excerpt">From serene beachfront settings to holistic wellness programs — Mexico awaits.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; August 26, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-biohacking-secrets.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-meditation.jpg" alt="Insider Tips of Amansala's Bikini Bootcamp"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-programs">Programs</span>
+        <h3 class="blog-card-title">Unveiling the Insider Tips of Amansala's Bikini Bootcamp</h3>
+        <p class="blog-card-excerpt">How we've been using natural elements and biohacking principles for over twenty years.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; July 22, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-mom-squad-tulum.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/group-laughing.jpg" alt="Mom Squad in Tulum"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-retreats">Retreats</span>
+        <h3 class="blog-card-title">Exploring Tulum's Wellness Scene with Your Mom Friends</h3>
+        <p class="blog-card-excerpt">Traveling with your mom squad is a journey of self-discovery, connection, and empowerment.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; July 22, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-community-healing.html" class="blog-card">
+      <div class="blog-card-img"><img src="amansala-candlelight.jpg" alt="Connection and Well-being at Amansala"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-retreats">Retreats</span>
+        <h3 class="blog-card-title">Embark on a Journey of Connection &amp; Well-being at Amansala</h3>
+        <p class="blog-card-excerpt">Wellness isn't a passing fad — it's ingrained in everyday living at Amansala.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; July 22, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-healing-harmony.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-meditation.jpg" alt="Sound Healing and Cacao Rituals"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">Healing Harmony in Tulum: Sound Healing and Cacao Rituals</h3>
+        <p class="blog-card-excerpt">Ancient traditions meet contemporary wellness techniques for transformative healing.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; July 22, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-body-positivity-social-media.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/yoga-class-shala.jpg" alt="Body Positivity Social Media"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">Embracing Body Positivity: The Social Media Sensation</h3>
+        <p class="blog-card-excerpt">Celebrate natural human features and join a movement that chooses self-love every day.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; May 9, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-summer-recipes.html" class="blog-card">
+      <div class="blog-card-img"><img src="img-fruit.jpg" alt="Healthy Summer Recipes"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-nutrition">Nutrition</span>
+        <h3 class="blog-card-title">Healthy Summer Recipes for Weight Loss</h3>
+        <p class="blog-card-excerpt">Five light, refreshing summer recipes that keep you energized and on track.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; May 2, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-mothers-day-amansala.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/spa-massage.jpg" alt="Mother's Day Gift at Amansala"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-retreats">Retreats</span>
+        <h3 class="blog-card-title">The Ideal Mother's Day Gift: A Wellness Retreat at Amansala</h3>
+        <p class="blog-card-excerpt">Give your mom the gift of wellness — lasting memories over material things.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; April 26, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-plant-based-nutrition.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/watermelon.jpg" alt="Plant-Based Nutrition"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-nutrition">Nutrition</span>
+        <h3 class="blog-card-title">Optimizing Your Health with Plant-Based Nutrition</h3>
+        <p class="blog-card-excerpt">You don't have to go fully vegan. Small shifts toward whole plants make a big difference.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; April 9, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-power-of-pilates.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-pilates.jpg" alt="The Power of Pilates"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-fitness">Fitness</span>
+        <h3 class="blog-card-title">The Power of Pilates: Your Complete Fitness Guide</h3>
+        <p class="blog-card-excerpt">From Mat to Reformer to HIIT Pilates — find the variation that transforms your body.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; April 2, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-home-workout-routine.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-circuit.jpg" alt="At-Home Fitness Routine"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-fitness">Fitness</span>
+        <h3 class="blog-card-title">Unlocking a Sustainable At-Home Fitness Routine</h3>
+        <p class="blog-card-excerpt">Creating a routine you can stick to requires planning, preference, and a little community.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; March 23, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-group-workouts.html" class="blog-card">
+      <div class="blog-card-img"><img src="mothersday-images/yoga-class-shala.jpg" alt="Health Benefits of Group Workouts"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-fitness">Fitness</span>
+        <h3 class="blog-card-title">The Health Benefits of Group Workouts</h3>
+        <p class="blog-card-excerpt">Group exercise participants experience 20% fewer poor mental health days. The science is in.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; March 7, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-calming-techniques.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-yin.jpg" alt="Calming Methods in Tulum"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">Five Calming Methods to Relax at Our Healing Retreat in Tulum</h3>
+        <p class="blog-card-excerpt">Meditation, yoga, nature walks, spa, and digital detox — five ways to truly let go.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; February 28, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-3-keys-bikini-wellness.html" class="blog-card">
+      <div class="blog-card-img"><img src="hero-experience.jpg" alt="3 Keys to Bikini Wellness"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">3 Keys to Bikini Wellness: Mind-Body Rejuvenation in Tulum</h3>
+        <p class="blog-card-excerpt">Movement, nourishment, and soulful self-care — the three pillars of feeling your best.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; February 16, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-sound-therapy-tulum.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-meditation.jpg" alt="Sound Therapy in Tulum"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-wellness">Wellness</span>
+        <h3 class="blog-card-title">Unveiling the Ancient Sound Therapy Secrets of Tulum</h3>
+        <p class="blog-card-excerpt">Sound meditation uses vibrations to promote physical, emotional, and mental well-being.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; February 10, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+    <a href="blog-holiday-exercises.html" class="blog-card">
+      <div class="blog-card-img"><img src="class-absolution.jpg" alt="Holiday Exercises"></div>
+      <div class="blog-card-body">
+        <span class="tag tag-fitness">Fitness</span>
+        <h3 class="blog-card-title">Top 7 Exercises to Stay Active This Holiday Season</h3>
+        <p class="blog-card-excerpt">Stay active, manage stress, and balance indulgence with these seven festive-season exercises.</p>
+        <div class="blog-card-meta">Darlene Sparling &nbsp;&middot;&nbsp; February 2, 2024</div>
+        <span class="blog-card-link">Read More &rarr;</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 40); });
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

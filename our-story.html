@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="In 2001, Melissa Perlman followed her heart to Tulum and founded Amansala and Bikini Bootcamp. 25 years later, this retreat continues to transform thousands of lives worldwide.">
+<meta name="keywords" content="Bikini Bootcamp history, Amansala story, Melissa Perlman Tulum, wellness retreat history, Tulum resort history, Amansala 2001">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Our Story | Bikini Bootcamp & Amansala Tulum Since 2001">
+<meta property="og:description" content="In 2001, Melissa Perlman followed her heart to Tulum and founded Amansala and Bikini Bootcamp. 25 years later, this retreat continues to transform thousands of lives worldwide.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/our-story">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Our Story | Bikini Bootcamp & Amansala Tulum Since 2001</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --sand: #f5efe6; --sand-light: #faf7f2; --driftwood: #b8a99a; --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d; --deep: #2c261e; --ocean: #6bb5b5; --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a; --white: #ffffff; --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif; --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-weight: 300; color: var(--deep); background: var(--sand); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* NAV */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 36px; display: flex; justify-content: space-between; align-items: center; transition: all 0.4s ease; }
+.nav.scrolled { background: rgba(247,242,234,0.97); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(196,168,130,0.25); padding: 12px 36px; }
+.nav-logo { text-decoration: none; }
+.nav-logo-img { height: 48px; width: auto; display: block; transition: opacity 0.3s; opacity: 0.92; }
+.nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+.nav-links a { color: rgba(255,255,255,0.9); text-decoration: none; font-family: var(--font-block); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-shadow: 0 1px 6px rgba(0,0,0,0.5); transition: color 0.25s, opacity 0.25s; }
+.nav-links a:hover { color: #fff; opacity: 0.75; }
+.nav.scrolled .nav-links a { color: #7a6450; text-shadow: none; }
+.nav.scrolled .nav-links a:hover { color: #4a3c2e; opacity: 1; }
+.nav-cta { padding: 8px 20px !important; border: 1px solid rgba(255,255,255,0.7) !important; color: rgba(255,255,255,0.95) !important; border-radius: 4px !important; letter-spacing: 0.2em !important; text-shadow: none !important; transition: background 0.3s, color 0.3s, border-color 0.3s !important; }
+.nav-cta:hover { background: rgba(255,255,255,0.15) !important; }
+.nav.scrolled .nav-cta { border-color: #9e7e5a !important; color: #4a3c2e !important; }
+.nav.scrolled .nav-cta:hover { background: #9e7e5a !important; color: #fff !important; }
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(62,52,42,0.82); backdrop-filter: blur(16px); min-width: 130px; padding: 12px 0 8px; z-index: 200; }
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.65rem; letter-spacing: 0.2em; white-space: nowrap; color: rgba(255,255,255,0.8); text-decoration: none; font-family: var(--font-body); text-transform: uppercase; font-weight: 300; }
+.dropdown-menu a:hover { color: #fff; }
+.nav.scrolled .dropdown-menu { background: rgba(247,242,234,0.98); border: 1px solid rgba(196,168,130,0.2); box-shadow: 0 4px 24px rgba(44,38,30,0.1); }
+.nav.scrolled .dropdown-menu a { color: #7a6450; }
+.nav.scrolled .dropdown-menu a:hover { color: #2c261e; }
+.mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 101; }
+.mobile-toggle span { width: 24px; height: 1.5px; background: var(--white); transition: 0.3s; }
+@media (max-width: 768px) {
+  .mobile-toggle { display: flex; }
+  .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(44,38,30,0.97); flex-direction: column; justify-content: center; align-items: center; gap: 28px; }
+  .nav-links.show { display: flex; }
+  .nav-links a { font-size: 0.82rem; color: rgba(255,255,255,0.88) !important; text-shadow: none !important; }
+}
+
+/* HERO */
+.story-hero {
+  height: 90vh; min-height: 620px; position: relative; overflow: hidden;
+  display: flex; align-items: flex-end;
+}
+.story-hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('about-images/melissa-boat-hero.jpg');
+  background-size: cover; background-position: center 30%;
+}
+.story-hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(20,14,8,0.92) 0%, rgba(20,14,8,0.35) 55%, transparent 100%);
+}
+.story-hero-content { position: relative; z-index: 2; padding: 80px 64px; color: white; max-width: 820px; }
+.story-hero-content .eyebrow { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--ocean-light); display: block; margin-bottom: 20px; }
+.story-hero-content h1 { font-family: var(--font-elegant); font-size: clamp(3.2rem, 7vw, 6.5rem); font-weight: 300; line-height: 1.0; margin-bottom: 24px; }
+.story-hero-content p { font-family: var(--font-elegant); font-style: italic; font-size: 1.15rem; color: rgba(255,255,255,0.68); line-height: 1.75; max-width: 520px; }
+@media (max-width: 680px) { .story-hero-content { padding: 48px 28px; } }
+
+/* INTRO STRIP */
+.story-intro { background: var(--deep); padding: 64px 60px; text-align: center; }
+.story-intro p { font-family: var(--font-elegant); font-size: clamp(1.1rem, 2vw, 1.45rem); font-style: italic; color: rgba(255,255,255,0.72); max-width: 820px; margin: 0 auto; line-height: 1.9; }
+
+/* ORIGIN SECTION */
+.story-origin { padding: 110px 40px; background: var(--sand-light); }
+.story-origin-inner { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.story-origin-text .eyebrow { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--earth); display: block; margin-bottom: 16px; }
+.story-origin-text h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 300; color: var(--deep); line-height: 1.15; margin-bottom: 32px; }
+.story-origin-text p { font-size: 0.95rem; color: var(--driftwood-dark); line-height: 1.9; font-weight: 300; margin-bottom: 20px; }
+.story-origin-photo { position: relative; }
+.story-origin-photo img { width: 100%; height: 580px; object-fit: cover; object-position: center top; display: block; }
+.story-origin-photo .est-badge { position: absolute; bottom: -20px; right: -20px; width: 100px; height: 100px; border-radius: 50%; background: var(--ocean); color: var(--white); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.est-badge span:first-child { font-family: var(--font-body); font-size: 0.5rem; letter-spacing: 0.3em; text-transform: uppercase; }
+.est-badge span:last-child { font-family: var(--font-brush); font-size: 1.6rem; font-weight: 600; margin-top: 2px; }
+@media (max-width: 860px) { .story-origin-inner { grid-template-columns: 1fr; gap: 48px; } .story-origin-photo img { height: 420px; } }
+
+/* PULL QUOTE */
+.story-pullquote { background: var(--earth); padding: 80px 60px; text-align: center; }
+.story-pullquote blockquote { font-family: var(--font-elegant); font-size: clamp(1.5rem, 3.2vw, 2.6rem); font-weight: 300; font-style: italic; color: rgba(255,255,255,0.9); max-width: 880px; margin: 0 auto 20px; line-height: 1.5; }
+.story-pullquote cite { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.32em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
+
+/* PHOTO STRIP */
+.story-photo-strip { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 480px; }
+.story-photo-strip .strip-item { overflow: hidden; position: relative; }
+.story-photo-strip .strip-item img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; transition: transform 0.7s ease; }
+.story-photo-strip .strip-item:hover img { transform: scale(1.05); }
+.strip-caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 20px 24px; background: linear-gradient(to top, rgba(20,14,8,0.7) 0%, transparent 100%); font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255,255,255,0.75); }
+@media (max-width: 680px) { .story-photo-strip { grid-template-columns: 1fr; height: auto; } .story-photo-strip .strip-item { height: 300px; } }
+
+/* FULL WIDTH STORY */
+.story-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; }
+.story-section.reverse .story-section-photo { order: 2; }
+.story-section.reverse .story-section-text { order: 1; }
+.story-section-photo { overflow: hidden; }
+.story-section-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; transition: transform 0.7s ease; }
+.story-section:hover .story-section-photo img { transform: scale(1.03); }
+.story-section-text { background: var(--white); padding: 72px 80px; display: flex; flex-direction: column; justify-content: center; }
+.story-section-text .eyebrow { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--ocean-deep); display: block; margin-bottom: 16px; }
+.story-section-text h2 { font-family: var(--font-elegant); font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 300; color: var(--deep); line-height: 1.15; margin-bottom: 28px; }
+.story-section-text p { font-size: 0.92rem; color: var(--driftwood-dark); line-height: 1.9; font-weight: 300; margin-bottom: 18px; }
+.story-section-text p:last-child { margin-bottom: 0; }
+@media (max-width: 860px) {
+  .story-section { grid-template-columns: 1fr; }
+  .story-section.reverse .story-section-photo { order: 0; }
+  .story-section.reverse .story-section-text { order: 0; }
+  .story-section-photo { height: 360px; }
+  .story-section-text { padding: 52px 36px; }
+}
+
+/* LEGACY STRIP */
+.story-legacy { background: var(--cream); padding: 96px 40px; text-align: center; }
+.story-legacy-inner { max-width: 900px; margin: 0 auto; }
+.story-legacy .eyebrow { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--earth); display: block; margin-bottom: 16px; }
+.story-legacy h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 300; color: var(--deep); line-height: 1.1; margin-bottom: 40px; }
+.legacy-items { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; margin-top: 56px; }
+.legacy-item { text-align: center; }
+.legacy-item .num { font-family: var(--font-elegant); font-size: 3.5rem; font-weight: 300; color: var(--ocean-deep); line-height: 1; margin-bottom: 8px; }
+.legacy-item h4 { font-family: var(--font-block); font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--deep); margin-bottom: 8px; }
+.legacy-item p { font-size: 0.82rem; color: var(--driftwood-dark); line-height: 1.7; font-weight: 300; }
+@media (max-width: 680px) { .legacy-items { grid-template-columns: 1fr; gap: 36px; } }
+
+/* PRESS ROW */
+.story-press { background: var(--sand); padding: 52px 40px; }
+.story-press-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+.story-press .eyebrow { font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--driftwood-dark); display: block; margin-bottom: 28px; }
+.press-logos { display: flex; justify-content: center; flex-wrap: wrap; gap: 32px; align-items: center; }
+.press-logos img { height: 28px; width: auto; opacity: 0.35; filter: grayscale(1); transition: opacity 0.3s; }
+.press-logos img:hover { opacity: 0.65; }
+.press-logos span { font-family: var(--font-block); font-size: 0.78rem; font-weight: 300; color: var(--earth); opacity: 0.4; letter-spacing: 0.15em; text-transform: uppercase; }
+
+/* FINAL CLOSING */
+.story-closing { background: var(--deep); padding: 110px 40px; text-align: center; position: relative; overflow: hidden; }
+.story-closing::before { content: ''; position: absolute; top: -60%; left: -40%; width: 180%; height: 220%; background: radial-gradient(ellipse, rgba(255,255,255,0.04) 0%, transparent 60%); }
+.story-closing .eyebrow { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--ocean-light); opacity: 0.8; margin-bottom: 20px; display: block; }
+.story-closing h2 { font-family: var(--font-elegant); font-size: clamp(2.2rem, 4.5vw, 4rem); font-weight: 300; color: var(--white); line-height: 1.15; margin-bottom: 12px; }
+.story-closing .sub { font-family: var(--font-elegant); font-style: italic; color: rgba(255,255,255,0.5); font-size: 1.1rem; margin-bottom: 48px; display: block; }
+.cta-btn { display: inline-block; padding: 15px 48px; background: var(--white); color: var(--deep); text-decoration: none; font-family: var(--font-block); font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 400; border-radius: 50px; transition: all 0.4s ease; }
+.cta-btn:hover { background: var(--ocean); color: var(--white); }
+.cta-btn-outline { background: transparent; color: var(--white) !important; border: 1px solid rgba(255,255,255,0.5); margin-left: 12px; }
+.cta-btn-outline:hover { background: rgba(255,255,255,0.1) !important; border-color: rgba(255,255,255,0.8); }
+
+footer { padding: 56px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: var(--font-brush); font-size: 1.4rem; color: var(--white); opacity: 0.85; margin-bottom: 14px; display: block; }
+footer p { font-size: 0.85rem; color: var(--white); opacity: 0.8; letter-spacing: 0.08em; font-weight: 300; }
+footer a { color: var(--white); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" class="nav-logo-img"/>
+  </a>
+  <ul class="nav-links">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="retreat-activities.html">Experience</a>
+      <div class="dropdown-menu">
+        <a href="retreat-activities.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="our-story.html">Our Story</a>
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="story-hero">
+  <div class="story-hero-bg"></div>
+  <div class="story-hero-overlay"></div>
+  <div class="story-hero-content">
+    <span class="eyebrow">Est. 2001 &mdash; Amansala, Tulum</span>
+    <h1>Our<br>Story</h1>
+    <p>A business. A family. A wellness empire in paradise — built from a dream, a beach, and four cabanas.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<div class="story-intro">
+  <p>Set at Amansala — Sanskrit for <em>peaceful waters</em> — Bikini Bootcamp has been connecting like-minded travellers through mindfulness and movement since 2001. Let our team take you away from the routine and stresses of everyday life, and we promise to send you back feeling better than when you arrived, with a glow lasting long after your sun tan has faded.</p>
+</div>
+
+<!-- ORIGIN -->
+<section class="story-origin">
+  <div class="story-origin-inner">
+    <div class="story-origin-text">
+      <span class="eyebrow">Where It Began</span>
+      <h2>A new life on the white sandy beaches of Tulum</h2>
+      <p>Devastated by 9/11, founder Melissa Perlman poured her energy into volunteering. Eventually, burned out from the New York City lifestyle, she wanted to leave the city and start something fresh.</p>
+      <p>Like many people after that day, Melissa asked herself: <em>"If I could live anywhere in the world, where would it be?"</em> She immediately knew the answer — the white sandy beaches of Tulum, just a few hours' flight from the hectic New York life she had been living.</p>
+      <p>She envisioned creating a place where people could come to reconnect to themselves and nature through a combination of fitness, time in nature, pampering, healthy food, and being around like-minded people. That place is Amansala.</p>
+    </div>
+    <div class="story-origin-photo">
+      <img src="story-melissa-building.png" alt="Melissa building the first cabana at Amansala" loading="lazy">
+      <div class="est-badge">
+        <span>Est.</span>
+        <span>2001</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PULL QUOTE -->
+<div class="story-pullquote">
+  <blockquote>"She followed her dreams and created a safe space for women to travel alone and leave feeling better than when they arrived."</blockquote>
+  <cite>Melissa Perlman &mdash; Founder, Bikini Bootcamp</cite>
+</div>
+
+<!-- PHOTO STRIP: 3 images -->
+<div class="story-photo-strip">
+  <div class="strip-item">
+    <img src="story-early-days.png" alt="Early days at Amansala" loading="lazy">
+    <div class="strip-caption">The early days</div>
+  </div>
+  <div class="strip-item">
+    <img src="melissa-teaching-fitness.jpg" alt="Melissa guiding classes" loading="lazy">
+    <div class="strip-caption">Melissa leading the classes</div>
+  </div>
+  <div class="strip-item">
+    <img src="melissa-monks-blessing.jpg" alt="Cultural connection in Tulum" loading="lazy">
+    <div class="strip-caption">Rooted in culture</div>
+  </div>
+</div>
+
+<!-- GROWTH SECTION -->
+<div class="story-section">
+  <div class="story-section-photo">
+    <img src="story-melissa-dad.png" alt="Melissa and her father at Amansala" loading="lazy">
+  </div>
+  <div class="story-section-text">
+    <span class="eyebrow">Growth &amp; Family</span>
+    <h2>From 4 cabanas to nearly 100 — and still going</h2>
+    <p>Amansala started with just 4 cabanas and has now grown into nearly 100. Thousands of people have found their home away from home here, and the resort continues to evolve. Melissa has stayed very active in the business, and it shows.</p>
+    <p>It shows in the staff — many of whom have been there for over a decade, some since the very early days. It shows in the classes, which are based on her original Bikini Bootcamp recipe. It shows in the clientele: some have been coming back for 20 years.</p>
+    <p>It shows in all the details that make this your ultimate wellness vacation.</p>
+  </div>
+</div>
+
+<!-- LEGACY SECTION -->
+<div class="story-section reverse">
+  <div class="story-section-photo">
+    <img src="about-images/melissa-beach-walk.jpg" alt="Melissa on the beach at Amansala" loading="lazy">
+  </div>
+  <div class="story-section-text">
+    <span class="eyebrow">The Mission</span>
+    <h2>More than just a focus on the physical body</h2>
+    <p>Our guests primarily come to lose weight and improve their health and fitness — but find they gain so much more. At Bikini Bootcamp, guests learn to manage their health and well-being in a way that lasts.</p>
+    <p>This retreat will allow you to hit the pause button, give back to yourself, and reflect on life. Six days on the beach that will change the way you feel for months to come.</p>
+    <p>She created a business. She created a family. She created a wellness empire in paradise.</p>
+  </div>
+</div>
+
+<!-- LEGACY NUMBERS -->
+<section class="story-legacy">
+  <div class="story-legacy-inner">
+    <span class="eyebrow">By the Numbers</span>
+    <h2>25+ years of transformations</h2>
+    <div class="legacy-items">
+      <div class="legacy-item">
+        <div class="num">25+</div>
+        <h4>Years in Tulum</h4>
+        <p>One of the most enduring wellness retreats in the world, rooted in the same values since day one.</p>
+      </div>
+      <div class="legacy-item">
+        <div class="num">4→100</div>
+        <h4>Cabanas</h4>
+        <p>Started with 4 beachfront cabanas in 2001. Now a full resort with nearly 100 rooms and growing.</p>
+      </div>
+      <div class="legacy-item">
+        <div class="num">1000s</div>
+        <h4>Lives Changed</h4>
+        <p>Thousands of women have come through Amansala and left transformed — body, mind, and spirit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<div class="story-press">
+  <div class="story-press-inner">
+    <span class="eyebrow">As Seen In</span>
+    <div class="press-logos">
+      <span>New York Times</span>
+      <span>Condé Nast Traveler</span>
+      <span>ABC News</span>
+      <span>Vogue</span>
+      <span>Drew Barrymore Show</span>
+    </div>
+  </div>
+</div>
+
+<!-- CLOSING -->
+<section class="story-closing">
+  <span class="eyebrow">Your Turn</span>
+  <h2>Amansala Bikini Bootcamp<br>by Melissa Perlman</h2>
+  <span class="sub">6 days of the ultimate bootcamp on the beaches of Tulum</span>
+  <div>
+    <a href="index.html#dates" class="cta-btn">Reserve Your Spot</a>
+    <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" class="cta-btn cta-btn-outline">Get in Touch</a>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Stay in eco-chic beachfront cabanas at Amansala Tulum. Private and shared rooms with Caribbean Sea views, premium amenities, and lush jungle surroundings.">
+<meta name="keywords" content="Amansala rooms, Tulum accommodation, beachfront cabanas Tulum, eco resort Tulum, Bikini Bootcamp rooms, Amansala hotel, Tulum beachfront resort">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Rooms & Accommodations | Amansala Tulum Retreat">
+<meta property="og:description" content="Stay in eco-chic beachfront cabanas at Amansala Tulum. Private and shared rooms with Caribbean Sea views, premium amenities, and lush jungle surroundings.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/rooms">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Rooms & Accommodations | Amansala Tulum Retreat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --sand: #f5efe6;
+  --sand-light: #faf7f2;
+  --driftwood: #b8a99a;
+  --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d;
+  --deep: #2c261e;
+  --ocean: #6bb5b5;
+  --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a;
+  --white: #ffffff;
+  --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif;
+  --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: var(--deep);
+  background: var(--white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── NAV ─── */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6b5a48;
+  backdrop-filter: blur(8px);
+  transition: padding 0.3s;
+}
+.nav-logo { text-decoration: none; }
+.nav-logo img { height: 44px; width: auto; display: block; }
+.nav-links {
+  display: flex; gap: 28px; list-style: none; align-items: center;
+}
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(245,240,230,0.7);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: #fff; }
+.nav-links a.active { color: #fff; font-weight: 500; }
+.nav-links .nav-cta {
+  padding: 8px 18px;
+  border: 1px solid rgba(245,240,230,0.5);
+  color: #fff;
+}
+.mobile-toggle {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; border: none; background: none; padding: 4px;
+}
+.mobile-toggle span {
+  display: block; width: 22px; height: 1.5px; background: #fff;
+}
+@media(max-width:860px){
+  .nav-links { display: none; }
+  .nav-links.show {
+    display: flex; flex-direction: column; position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #6b5a48;
+    justify-content: center; align-items: center; gap: 32px; z-index: 99;
+  }
+  .nav-links.show a { font-size: 1rem; letter-spacing: 0.3em; color: #fff; }
+  .mobile-toggle { display: flex; }
+}
+
+/* ─── HERO ─── */
+.hero {
+  height: 88vh;
+  min-height: 600px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-img {
+  position: absolute; inset: 0;
+  background-image: url('https://images.squarespace-cdn.com/content/v1/63f3db8dfbb7eb30c2b0fb72/26476bde-81f0-43d0-b040-f251599a66e6/Tropical+balcony+with+ocean+view.png');
+  background-size: cover;
+  background-position: center;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(44,38,30,0.72) 0%, rgba(44,38,30,0.1) 60%, transparent 100%);
+}
+.hero-text {
+  position: relative; z-index: 2;
+  padding: 0 72px 72px;
+  max-width: 700px;
+}
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ocean-light);
+  font-weight: 400;
+  margin-bottom: 18px;
+  display: block;
+}
+.hero-headline {
+  font-family: var(--font-elegant);
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.75;
+  max-width: 440px;
+}
+
+/* ─── INTRO STRIP ─── */
+.intro-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid #e8e0d6;
+}
+.intro-strip-left {
+  padding: 64px 72px;
+  border-right: 1px solid #e8e0d6;
+}
+.intro-strip-left p {
+  font-family: var(--font-elegant);
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--earth);
+  line-height: 1.8;
+}
+.intro-strip-right {
+  padding: 64px 72px;
+  display: flex;
+  align-items: center;
+}
+.room-count-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  width: 100%;
+}
+.room-count-item {}
+.room-count-num {
+  font-family: var(--font-elegant);
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--deep);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.room-count-label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--driftwood-dark);
+  font-weight: 400;
+}
+
+/* ─── SECTION LABEL ─── */
+.section-label {
+  padding: 80px 72px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.section-label-line {
+  flex: 1;
+  height: 1px;
+  background: #e8e0d6;
+}
+.section-label-text {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--driftwood-dark);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* ─── ROOM ROW ─── */
+.room-row {
+  display: grid;
+  grid-template-columns: 60fr 40fr;
+  min-height: 580px;
+  margin-bottom: 2px;
+}
+.room-row.reverse { grid-template-columns: 40fr 60fr; }
+.room-row.reverse .room-row-img { order: 2; }
+.room-row.reverse .room-row-info { order: 1; }
+
+.room-row-img {
+  position: relative;
+  overflow: hidden;
+}
+.room-row-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 1s ease;
+}
+.room-row:hover .room-row-img img { transform: scale(1.03); }
+
+/* Thumbnail strip for rooms with multiple images */
+.room-thumbs {
+  position: absolute;
+  bottom: 20px; left: 20px;
+  display: flex;
+  gap: 8px;
+}
+.room-thumb {
+  width: 72px; height: 52px;
+  object-fit: cover;
+  opacity: 0.75;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  border: 2px solid transparent;
+}
+.room-thumb:hover, .room-thumb.active { opacity: 1; border-color: #fff; }
+
+.room-row-info {
+  background: var(--white);
+  padding: 64px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 1px solid #e8e0d6;
+}
+.room-row.reverse .room-row-info { border-left: none; border-right: 1px solid #e8e0d6; }
+
+.room-tier {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ocean-deep);
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+.room-title {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.4rem, 3.5vw, 3.4rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--deep);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.room-divider {
+  width: 40px; height: 1px;
+  background: var(--driftwood);
+  margin-bottom: 22px;
+}
+.room-desc {
+  font-family: var(--font-elegant);
+  font-size: 1.05rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--earth);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+.room-features {
+  list-style: none;
+  margin-bottom: 28px;
+}
+.room-features li {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--earth);
+  padding: 9px 0;
+  border-bottom: 1px solid #f0e8de;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.room-features li::before {
+  content: '';
+  width: 18px; height: 1px;
+  background: var(--driftwood);
+  flex-shrink: 0;
+}
+.room-price-note {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: var(--driftwood-dark);
+  letter-spacing: 0.05em;
+}
+
+/* ─── GALLERY ROW (Triple Queen / Shared) ─── */
+.gallery-section {
+  padding: 80px 72px;
+  background: var(--sand-light);
+  border-top: 1px solid #e8e0d6;
+}
+.gallery-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 48px;
+  align-items: end;
+}
+.gallery-header-left .room-tier { margin-bottom: 12px; }
+.gallery-header-left .room-title { margin-bottom: 0; }
+.gallery-header-right {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: var(--earth);
+  line-height: 1.8;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3px;
+  height: 420px;
+}
+.gallery-item {
+  overflow: hidden;
+  position: relative;
+}
+.gallery-item img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+.gallery-item:hover img { transform: scale(1.04); }
+
+/* ─── SHARED NOTE ─── */
+.shared-note {
+  padding: 40px 72px;
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-top: 1px solid #e8e0d6;
+}
+.shared-note-icon {
+  width: 32px; height: 32px;
+  flex-shrink: 0;
+  opacity: 0.5;
+}
+.shared-note p {
+  font-family: var(--font-elegant);
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--earth);
+  line-height: 1.65;
+}
+
+/* ─── BOOK CTA ─── */
+.book-cta {
+  background: #6b5a48;
+  padding: 100px 72px;
+  text-align: center;
+}
+.book-cta-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ocean-light);
+  margin-bottom: 18px;
+}
+.book-cta h2 {
+  font-family: var(--font-elegant);
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.book-cta p {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+  max-width: 520px;
+  margin: 0 auto 40px;
+}
+.book-btn {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-weight: 400;
+  padding: 16px 52px;
+  background: var(--ocean);
+  color: var(--white);
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.book-btn:hover { background: var(--ocean-deep); }
+
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%; transform: translateX(-50%);
+  background: rgba(62,52,42,0.82);
+  backdrop-filter: blur(16px);
+  min-width: 130px;
+  padding: 12px 0 8px 0;
+  z-index: 200;
+}
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-weight: 300;
+}
+.dropdown-menu a:hover { color: #fff; }
+.dropdown-menu a.active { color: var(--ocean-light); }
+
+/* ─── FADE UP ─── */
+.fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-up.visible { opacity: 1; transform: none; }
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  .intro-strip { grid-template-columns: 1fr; }
+  .intro-strip-left { border-right: none; border-bottom: 1px solid #e8e0d6; padding: 48px 40px; }
+  .intro-strip-right { padding: 48px 40px; }
+  .section-label { padding: 60px 40px 0; }
+  .room-row, .room-row.reverse { grid-template-columns: 1fr; min-height: auto; }
+  .room-row-img { height: 640px; }
+  .room-row.reverse .room-row-img { order: 1; }
+  .room-row.reverse .room-row-info { order: 2; }
+  .room-row-info { padding: 48px 40px; border-left: none !important; border-right: none !important; border-top: 1px solid #e8e0d6; }
+  .gallery-section { padding: 60px 40px; }
+  .gallery-header { grid-template-columns: 1fr; gap: 20px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; height: auto; }
+  .gallery-item { height: 240px; }
+  .gallery-item:first-child { grid-column: span 2; height: 300px; }
+  .shared-note { padding: 32px 40px; }
+  .book-cta { padding: 80px 40px; }
+  .hero-text { padding: 0 40px 56px; }
+}
+@media(max-width:600px){
+  .nav { padding: 14px 20px; }
+  .hero { height: 75vh; }
+  .hero-text { padding: 0 24px 44px; }
+  .intro-strip-left, .intro-strip-right { padding: 40px 24px; }
+  .section-label { padding: 48px 24px 0; }
+  .room-row-img { height: 300px; }
+  .room-row-info { padding: 36px 24px; }
+  .room-count-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+  .gallery-section { padding: 48px 24px; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item:first-child { grid-column: span 1; }
+  .shared-note { padding: 28px 24px; flex-direction: column; align-items: flex-start; }
+  .book-cta { padding: 64px 24px; }
+}
+footer { padding: 44px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: 'Archetype Bayer Universal', 'Futura', sans-serif; font-size: 1.1rem; color: #ffffff; opacity: 0.75; margin-bottom: 10px; display: block; }
+footer p { font-size: 0.68rem; color: #ffffff; opacity: 0.65; letter-spacing: 0.12em; font-weight: 200; }
+footer a { color: #6bb5b5; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li class="nav-dropdown">
+      <a href="index.html#experience">Experience</a>
+      <div class="dropdown-menu">
+        <a href="typical-day.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html" class="active">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="index.html#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="index.html#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-text">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" style="height:60px;width:auto;display:block;margin-bottom:20px;opacity:0.92;">
+    <span class="hero-eyebrow">Amansala · Tulum, Mexico</span>
+    <h1 class="hero-headline">Where you'll<br>rest &amp; restore</h1>
+
+  </div>
+</section>
+
+<!-- INTRO STRIP -->
+<div class="intro-strip fade-up">
+  <div class="intro-strip-left">
+    <p>From beachfront terraces with unobstructed sea views to tranquil garden hideaways surrounded by tropical greenery — every room at Amansala is designed to feel like a sanctuary. Whitewashed walls, natural textures, open air, and the sound of the Caribbean just outside your door.</p>
+  </div>
+  <div class="intro-strip-right">
+    <div class="room-count-grid">
+      <div class="room-count-item">
+        <div class="room-count-num">5</div>
+        <div class="room-count-label">Room Categories</div>
+      </div>
+      <div class="room-count-item">
+        <div class="room-count-num">Est.</div>
+        <div class="room-count-label">2001 · Tulum</div>
+      </div>
+      <div class="room-count-item">
+        <div class="room-count-num">100%</div>
+        <div class="room-count-label">Beachfront Property</div>
+      </div>
+      <div class="room-count-item">
+        <div class="room-count-num">6</div>
+        <div class="room-count-label">Nights · Full Program</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION LABEL: PRIVATE ROOMS -->
+<div class="section-label fade-up">
+  <div class="section-label-line"></div>
+  <div class="section-label-text">Private Rooms</div>
+  <div class="section-label-line"></div>
+</div>
+
+<!-- BEACHFRONT ROOM -->
+<div class="room-row fade-up" id="beachfront">
+  <div class="room-row-img">
+    <img src="https://images.squarespace-cdn.com/content/v1/63f3db8dfbb7eb30c2b0fb72/d90e9a75-b898-42ab-b80f-579229edf2fc/Beachfront-Room.jpg" alt="Beachfront Room at Amansala" id="bf-main">
+  </div>
+  <div class="room-row-info">
+    <div class="room-tier">Best Category</div>
+    <h2 class="room-title">Beachfront<br>Room</h2>
+    <div class="room-divider"></div>
+    <p class="room-desc">Our finest category, facing directly to the sea with a large private terrace and unobstructed Caribbean views. Wake to the sound of waves. Fall asleep with a sea breeze. The most immersive Amansala experience.</p>
+    <ul class="room-features">
+      <li>King Bed or 2 Queen Beds</li>
+      <li>Large Private Terrace</li>
+      <li>Direct Sea View</li>
+      <li>Private Bathroom</li>
+      <li>Closet &amp; Safety Deposit Box</li>
+    </ul>
+    <p class="room-price-note">Prices vary by session date</p>
+  </div>
+</div>
+
+<!-- SUPERIOR ROOM -->
+<div class="room-row reverse fade-up" id="superior">
+  <div class="room-row-info">
+    <div class="room-tier">Superior</div>
+    <h2 class="room-title">Superior<br>Room</h2>
+    <div class="room-divider"></div>
+    <p class="room-desc">Not right on the beach, but just steps to the sea. These lovely rooms are bright, airy, and beautifully appointed — a step up in comfort and style with easy access to the Caribbean just below.</p>
+    <ul class="room-features">
+      <li>King Bed</li>
+      <li>Private Bathroom</li>
+      <li>Closet &amp; Safety Deposit Box</li>
+      <li>Steps from the Sea</li>
+    </ul>
+    <p class="room-price-note">Prices vary by session date</p>
+  </div>
+  <div class="room-row-img">
+    <img src="https://images.squarespace-cdn.com/content/v1/63f3db8dfbb7eb30c2b0fb72/454ff98e-360c-476d-beac-c2363e1c0359/A-Room-Superior+%281%29+%281%29+%281%29.JPG" alt="Superior Room at Amansala" id="sup-main">
+  </div>
+</div>
+
+<!-- GARDEN ROOM -->
+<div class="room-row fade-up" id="garden">
+  <div class="room-row-img">
+    <img src="images/sunlit-bedroom.webp" alt="Garden Room at Amansala" id="gd-main" style="object-position: center 20%;">
+  </div>
+  <div class="room-row-info">
+    <div class="room-tier">Garden</div>
+    <h2 class="room-title">Garden<br>Room</h2>
+    <div class="room-divider"></div>
+    <p class="room-desc">Charming and bright with white plaster walls, natural wood beams, and a view into the lush tropical garden. A peaceful, shaded sanctuary — warm, grounding, and full of natural light.</p>
+    <ul class="room-features">
+      <li>King Bed</li>
+      <li>Garden View</li>
+      <li>Private Bathroom</li>
+      <li>Closet &amp; Safety Deposit Box</li>
+    </ul>
+    <p class="room-price-note">Prices vary by session date</p>
+  </div>
+</div>
+
+<!-- SECTION LABEL: SHARED ROOMS -->
+<div class="section-label fade-up" style="padding-top:64px;">
+  <div class="section-label-line"></div>
+  <div class="section-label-text" style="font-size:0.82rem;">Shared Rooms · For Two Friends</div>
+  <div class="section-label-line"></div>
+</div>
+
+<!-- TRIPLE QUEEN DESCRIPTION -->
+<div style="max-width:860px;margin:0 auto;padding:0 40px 48px;">
+  <p style="font-family:'Jost',sans-serif;font-size:0.95rem;font-weight:300;color:var(--earth-mid);line-height:1.9;">A spacious shared room where each guest has their own private nook while sharing with 2 other friends. Located farther back on the property, these rooms do not have a beach view, but are comfortable and inviting.</p>
+</div>
+
+<!-- DOUBLE ROOMS - TWO CARDS -->
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px;" class="double-rooms-grid">
+
+  <!-- Double Beachview -->
+  <div style="display:flex;flex-direction:column;">
+    <div style="overflow:hidden;height:520px;">
+      <img loading="lazy" src="room-double-beachview.jpg" alt="Double Beachview Room at Amansala" style="width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1s ease;">
+    </div>
+    <div style="background:var(--white);padding:40px 44px;">
+      <div style="font-family:var(--font-block);font-size:0.52rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--driftwood-dark);margin-bottom:10px;">Shared · Double</div>
+      <h3 style="font-family:var(--font-elegant);font-size:2rem;font-weight:300;font-style:italic;color:var(--deep);margin-bottom:16px;">Double Beachview</h3>
+      <p style="font-family:var(--font-body);font-size:0.88rem;font-weight:300;color:var(--earth);line-height:1.85;margin-bottom:20px;">Two beds, wooden beam ceilings, and a shared ocean view straight out to the Caribbean — shared with one friend, in a space that feels anything but cramped.</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>2 Beds · Private Bathroom</div>
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>Shared Ocean View</div>
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>Closet &amp; Safety Deposit Box</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Double Garden -->
+  <div style="display:flex;flex-direction:column;">
+    <div style="overflow:hidden;height:520px;">
+      <img loading="lazy" src="room-double-garden.jpg" alt="Double Garden Room at Amansala" style="width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1s ease;">
+    </div>
+    <div style="background:var(--white);padding:40px 44px;">
+      <div style="font-family:var(--font-block);font-size:0.52rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--driftwood-dark);margin-bottom:10px;">Shared · Double</div>
+      <h3 style="font-family:var(--font-elegant);font-size:2rem;font-weight:300;font-style:italic;color:var(--deep);margin-bottom:16px;">Double Garden</h3>
+      <p style="font-family:var(--font-body);font-size:0.88rem;font-weight:300;color:var(--earth);line-height:1.85;margin-bottom:20px;">Bright, airy, and beautifully designed — macramé wall art, platform beds, and lush garden light filtering through the windows. Perfect for two friends.</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>2 Beds · Private Bathroom</div>
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>Garden View</div>
+        <div style="font-size:0.78rem;font-weight:300;color:var(--earth);display:flex;align-items:center;gap:10px;"><span style="width:16px;height:1px;background:var(--driftwood);display:inline-block;flex-shrink:0;"></span>Closet &amp; Safety Deposit Box</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<style>
+@media (max-width: 768px) {
+  .double-rooms-grid { grid-template-columns: 1fr !important; }
+}
+</style>
+
+<!-- SHARED NOTE -->
+<div class="shared-note fade-up">
+  <svg class="shared-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/>
+  </svg>
+  <p>Shared rooms can only be booked by two friends travelling together. You cannot book a shared room as a solo guest.</p>
+</div>
+
+<!-- ROOM GALLERY LINK -->
+<div style="background:#efe8db;padding:56px 40px;text-align:center;border-top:1px solid #e8dece;">
+  <div style="font-family:var(--font-block);font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--driftwood-dark);margin-bottom:14px;">See more</div>
+  <h2 style="font-family:var(--font-elegant);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;font-style:italic;color:var(--deep);margin-bottom:20px;">Browse the Room Gallery</h2>
+  <a href="room-gallery.html" style="display:inline-block;font-family:var(--font-block);font-size:0.58rem;letter-spacing:0.28em;text-transform:uppercase;color:#ffffff;background:#9e7e5a;border:1px solid #9e7e5a;padding:16px 36px;text-decoration:none;cursor:pointer;transition:background 0.3s;" onmouseover="this.style.background='#4a3c2e';this.style.borderColor='#4a3c2e';" onmouseout="this.style.background='#9e7e5a';this.style.borderColor='#9e7e5a';">See More Room Photos &rarr;</a>
+</div>
+
+<!-- BOOK CTA -->
+<section class="book-cta fade-up">
+  <div class="book-cta-eyebrow">Ready to reserve your spot?</div>
+  <h2>Choose your dates &amp; book</h2>
+  <p>Select your retreat week and choose your room type at checkout. All room categories are available when you book your session dates.</p>
+  <a href="index.html#dates" class="book-btn">View Available Dates &amp; Book</a>
+</section>
+
+<script>
+// Nav scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Image swap for room thumbnails
+function swapImg(mainId, src, thumb) {
+  document.getElementById(mainId).src = src;
+  thumb.closest('.room-row-img').querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active'));
+  thumb.classList.add('active');
+}
+
+// Fade up on scroll
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+
+<!-- BOOK NOW CTA -->
+<div style="background:#6bb5b5;padding:32px 40px;text-align:center;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;">
+  <span style="font-family:Oswald,sans-serif;font-size:0.65rem;letter-spacing:0.32em;text-transform:uppercase;color:rgba(255,255,255,0.85);">2026 Retreats &nbsp;&middot;&nbsp; Limited Availability</span>
+  <a href="index.html#dates" style="display:inline-block;padding:11px 32px;background:#fff;color:#2c261e;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:500;border-radius:50px;white-space:nowrap;">Book Now &rarr;</a>
+  <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" style="display:inline-block;padding:11px 32px;border:1px solid rgba(255,255,255,0.6);color:#fff;text-decoration:none;font-family:Oswald,sans-serif;font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:300;border-radius:50px;white-space:nowrap;">Have Questions?</a>
+</div>
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+</body>
+</html>

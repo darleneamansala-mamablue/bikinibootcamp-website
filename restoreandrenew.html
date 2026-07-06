@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Restore & Renew is Bikini Bootcamp's gentler retreat — yoga, pilates, 3 included massages, daily meditation, Mayan ceremonies, and nourishing food. Pure restoration in Tulum.">
+<meta name="keywords" content="restore and renew retreat, gentle wellness retreat Tulum, restorative yoga retreat Mexico, relaxation retreat Tulum, Amansala wellness retreat, massage retreat Mexico">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikini Bootcamp at Amansala">
+<meta property="og:title" content="Restore & Renew Retreat | Gentle Wellness at Amansala Tulum">
+<meta property="og:description" content="Restore & Renew is Bikini Bootcamp's gentler retreat — yoga, pilates, 3 included massages, daily meditation, Mayan ceremonies, and nourishing food. Pure restoration in Tulum.">
+<meta property="og:url" content="https://www.bikinibootcamp.com/restoreandrenew">
+<meta property="og:image" content="https://www.bikinibootcamp.com/strip-pool-beach.jpg">
+<title>Restore & Renew Retreat | Gentle Wellness at Amansala Tulum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500&family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/archetype-bayer-universal" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --sand: #f5efe6; --sand-light: #faf7f2; --driftwood: #b8a99a; --driftwood-dark: #8c7e6f;
+  --earth: #5c4f3d; --deep: #2c261e; --ocean: #6bb5b5; --ocean-light: #a3d5d5;
+  --ocean-deep: #3d8a8a; --white: #ffffff; --cream: #f0ebe2;
+  --font-brush: 'Archetype Bayer Universal', 'Futura', sans-serif;
+  --font-block: 'Oswald', sans-serif; --font-body: 'Jost', sans-serif;
+  --font-elegant: 'Cormorant Garamond', serif;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-weight: 300; color: var(--deep); background: var(--sand); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* NAV */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 36px; display: flex; justify-content: space-between; align-items: center; transition: all 0.4s ease; }
+.nav.scrolled { background: rgba(247,242,234,0.97); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(196,168,130,0.25); padding: 12px 36px; }
+.nav-logo { text-decoration: none; }
+.nav-logo-img { height: 48px; width: auto; display: block; transition: opacity 0.3s; opacity: 0.92; }
+.nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+.nav-links a { color: rgba(255,255,255,0.9); text-decoration: none; font-family: var(--font-block); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; text-shadow: 0 1px 6px rgba(0,0,0,0.5); transition: color 0.25s, opacity 0.25s; }
+.nav-links a:hover { color: #fff; opacity: 0.75; }
+.nav.scrolled .nav-links a { color: #7a6450; text-shadow: none; }
+.nav.scrolled .nav-links a:hover { color: #4a3c2e; opacity: 1; }
+.nav-cta { padding: 8px 20px !important; border: 1px solid rgba(255,255,255,0.7) !important; color: rgba(255,255,255,0.95) !important; border-radius: 4px !important; letter-spacing: 0.2em !important; text-shadow: none !important; transition: background 0.3s, color 0.3s, border-color 0.3s !important; }
+.nav-cta:hover { background: rgba(255,255,255,0.15) !important; }
+.nav.scrolled .nav-cta { border-color: #9e7e5a !important; color: #4a3c2e !important; }
+.nav.scrolled .nav-cta:hover { background: #9e7e5a !important; color: #fff !important; }
+.nav-dropdown { position: relative; }
+.nav-dropdown > a::after { content: ' ▾'; font-size: 0.55rem; opacity: 0.7; }
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(62,52,42,0.82); backdrop-filter: blur(16px); min-width: 160px; padding: 12px 0 8px; z-index: 200; }
+.nav-dropdown:hover .dropdown-menu { display: block; }
+.dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.65rem; letter-spacing: 0.2em; white-space: nowrap; color: rgba(255,255,255,0.8); text-decoration: none; font-family: var(--font-body); text-transform: uppercase; font-weight: 300; }
+.dropdown-menu a:hover { color: #fff; }
+.nav.scrolled .dropdown-menu { background: rgba(247,242,234,0.98); border: 1px solid rgba(196,168,130,0.2); box-shadow: 0 4px 24px rgba(44,38,30,0.1); }
+.nav.scrolled .dropdown-menu a { color: #7a6450; }
+.nav.scrolled .dropdown-menu a:hover { color: #2c261e; }
+.mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 101; }
+.mobile-toggle span { width: 24px; height: 1.5px; background: var(--white); transition: 0.3s; }
+@media (max-width: 768px) {
+  .mobile-toggle { display: flex; }
+  .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(44,38,30,0.97); flex-direction: column; justify-content: center; align-items: center; gap: 28px; }
+  .nav-links.show { display: flex; }
+  .nav-links a { font-size: 0.82rem; color: rgba(255,255,255,0.88) !important; text-shadow: none !important; }
+}
+
+/* HERO */
+.hero { position: relative; height: 100vh; min-height: 680px; display: flex; align-items: flex-end; overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; background-image: url('strip-pool-beach.jpg'); background-size: cover; background-position: center 40%; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,14,8,0.9) 0%, rgba(20,14,8,0.3) 55%, transparent 100%); }
+.hero-content { position: relative; z-index: 2; padding: 80px 64px; color: white; max-width: 800px; }
+.hero-content .eyebrow { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.42em; text-transform: uppercase; color: var(--ocean-light); display: block; margin-bottom: 20px; }
+.hero-content h1 { font-family: var(--font-elegant); font-size: clamp(3.5rem, 7vw, 6.5rem); font-weight: 300; line-height: 1.0; margin-bottom: 24px; }
+.hero-content p { font-family: var(--font-elegant); font-style: italic; font-size: 1.15rem; color: rgba(255,255,255,0.68); line-height: 1.75; max-width: 540px; margin-bottom: 36px; }
+.hero-btn { display: inline-block; font-family: var(--font-block); font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; padding: 16px 40px; background: var(--ocean); color: var(--white); text-decoration: none; border-radius: 50px; transition: background 0.3s; }
+.hero-btn:hover { background: var(--ocean-deep); }
+@media (max-width: 680px) { .hero-content { padding: 48px 28px; } .hero-content h1 { font-size: 3rem; } }
+
+/* INTRO STRIP */
+.intro-strip { background: var(--deep); padding: 64px 60px; text-align: center; }
+.intro-strip p { font-family: var(--font-elegant); font-size: clamp(1.1rem, 2vw, 1.45rem); font-style: italic; color: rgba(255,255,255,0.72); max-width: 820px; margin: 0 auto; line-height: 1.9; }
+
+/* SECTION LABELS */
+.eyebrow { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.42em; text-transform: uppercase; color: var(--earth); display: block; margin-bottom: 14px; }
+.section-h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; color: var(--deep); line-height: 1.15; }
+
+/* WHAT'S INCLUDED */
+.included-section { padding: 100px 40px; background: var(--sand-light); }
+.included-inner { max-width: 1100px; margin: 0 auto; }
+.included-header { text-align: center; margin-bottom: 64px; }
+.included-header .sub { font-family: var(--font-elegant); font-style: italic; font-size: 1rem; color: var(--earth); opacity: 0.7; display: block; margin-top: 12px; }
+.included-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--driftwood); max-width: 860px; margin: 0 auto 0; }
+.included-item { display: flex; align-items: flex-start; gap: 18px; padding: 24px 28px 24px 0; border-bottom: 1px solid rgba(184,169,154,0.35); }
+.included-item:nth-child(even) { padding-left: 28px; border-left: 1px solid rgba(184,169,154,0.35); }
+.included-check { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--ocean-light); display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.included-check::after { content: ''; width: 6px; height: 10px; border-right: 1.5px solid var(--ocean-deep); border-bottom: 1.5px solid var(--ocean-deep); transform: rotate(45deg) translateY(-1px); display: block; }
+.included-item-text h4 { font-family: var(--font-block); font-size: 0.8rem; font-weight: 400; letter-spacing: 0.16em; text-transform: uppercase; color: var(--deep); margin-bottom: 4px; }
+.included-item-text p { font-size: 0.82rem; color: var(--driftwood-dark); font-weight: 200; line-height: 1.55; }
+.included-note { max-width: 860px; margin: 36px auto 0; background: var(--cream); border-left: 3px solid var(--ocean); padding: 20px 28px; }
+.included-note p { font-size: 0.85rem; color: var(--earth); line-height: 1.7; font-weight: 300; }
+.included-note p + p { margin-top: 8px; }
+@media (max-width: 640px) { .included-grid { grid-template-columns: 1fr; } .included-item:nth-child(even) { padding-left: 0; border-left: none; } }
+
+/* PHOTO PANELS */
+.panels { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 420px; }
+.panel { overflow: hidden; position: relative; }
+.panel img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s ease; }
+.panel:hover img { transform: scale(1.05); }
+.panel-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 18px 22px; background: linear-gradient(to top, rgba(20,14,8,0.72) 0%, transparent 100%); font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+@media (max-width: 680px) { .panels { grid-template-columns: 1fr; height: auto; } .panel { height: 260px; } }
+
+/* RECONNECT SECTION */
+.reconnect { padding: 100px 40px; background: var(--sand-light); }
+.reconnect-inner { max-width: 1160px; margin: 0 auto; }
+.reconnect-header { text-align: center; margin-bottom: 72px; }
+.reconnect-header .eyebrow { color: var(--ocean-deep); }
+.reconnect-header h2 { font-family: var(--font-elegant); font-size: clamp(2.2rem, 4vw, 3.4rem); font-weight: 300; font-style: italic; color: var(--deep); line-height: 1.15; margin-bottom: 14px; }
+.reconnect-header p { font-family: var(--font-elegant); font-style: italic; font-size: 1.05rem; color: var(--driftwood-dark); }
+.reconnect-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-bottom: 72px; }
+.pillar { text-align: center; }
+.pillar-img { width: 100%; aspect-ratio: 3/2.5; overflow: hidden; border-radius: 12px; margin-bottom: 24px; }
+.pillar-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s ease; }
+.pillar:hover .pillar-img img { transform: scale(1.04); }
+.pillar-name { font-family: var(--font-elegant); font-size: 2.4rem; font-weight: 300; color: var(--driftwood); margin-bottom: 20px; }
+.pillar-items { list-style: none; border-top: 1px solid rgba(184,169,154,0.35); }
+.pillar-items li { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(184,169,154,0.22); font-size: 0.88rem; color: var(--deep); font-weight: 300; }
+.pillar-items li span { color: var(--driftwood); font-size: 0.75rem; }
+@media (max-width: 768px) {
+  .reconnect-pillars { grid-template-columns: 1fr; gap: 48px; }
+}
+@media (max-width: 860px) { .difference { grid-template-columns: 1fr; } .diff-photo { height: 380px; } .diff-text { padding: 52px 36px; } }
+
+/* MASSAGE HIGHLIGHT */
+.massage-highlight { background: var(--ocean-deep); padding: 80px 60px; text-align: center; }
+.massage-highlight .eyebrow { color: var(--ocean-light); opacity: 0.85; }
+.massage-highlight h2 { font-family: var(--font-elegant); font-size: clamp(2.2rem, 4vw, 3.8rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 16px; }
+.massage-highlight p { font-family: var(--font-elegant); font-style: italic; color: rgba(255,255,255,0.68); font-size: 1.1rem; max-width: 620px; margin: 0 auto; line-height: 1.8; }
+
+/* ACTIVITIES GRID */
+.activities { padding: 100px 40px; background: var(--cream); }
+.activities-inner { max-width: 1100px; margin: 0 auto; }
+.activities-header { text-align: center; margin-bottom: 64px; }
+.activities-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+.activity-card { position: relative; overflow: hidden; height: 320px; }
+.activity-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
+.activity-card:hover img { transform: scale(1.06); }
+.activity-card-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,14,8,0.78) 0%, rgba(20,14,8,0.1) 60%, transparent 100%); }
+.activity-card-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px 28px; }
+.activity-card-label h4 { font-family: var(--font-elegant); font-size: 1.4rem; font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 4px; }
+.activity-card-label span { font-family: var(--font-block); font-size: 0.58rem; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(255,255,255,0.6); }
+@media (max-width: 760px) { .activities-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .activities-grid { grid-template-columns: 1fr; } .activity-card { height: 260px; } }
+
+/* DATES */
+.rnr-dates { padding: 80px 40px; background: var(--sand); text-align: center; }
+.rnr-dates .section-label { font-family: var(--font-block); font-size: 0.65rem; letter-spacing: 0.38em; text-transform: uppercase; color: var(--ocean-deep); margin-bottom: 10px; display: block; }
+.rnr-dates h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 300; font-style: italic; color: var(--deep); margin-bottom: 8px; }
+.rnr-dates .sub { font-family: var(--font-elegant); font-style: italic; font-size: 1rem; color: var(--driftwood-dark); margin-bottom: 44px; display: block; }
+.rnr-dates-grid { display: grid; grid-template-columns: 1fr 1fr; max-width: 720px; margin: 0 auto 28px; border-top: 1px solid rgba(184,169,154,0.5); border-left: 1px solid rgba(184,169,154,0.5); }
+.rnr-date-card { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; border-right: 1px solid rgba(184,169,154,0.5); border-bottom: 1px solid rgba(184,169,154,0.5); text-decoration: none; color: var(--deep); transition: background 0.3s ease; }
+.rnr-date-card:hover { background: rgba(107,181,181,0.07); }
+.rnr-date-card .date-range { font-family: var(--font-elegant); font-size: clamp(1.05rem, 1.6vw, 1.25rem); font-style: italic; font-weight: 500; color: var(--deep); text-align: left; }
+.rnr-date-card .book-link { display: inline-block; padding: 9px 20px; border: 1.5px solid var(--ocean); border-radius: 50px; font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ocean-deep); font-weight: 500; transition: all 0.3s ease; white-space: nowrap; flex-shrink: 0; }
+.rnr-date-card:hover .book-link { background: var(--ocean); color: #fff; border-color: var(--ocean); }
+.rnr-date-card .soon-link { display: inline-block; padding: 9px 20px; border: 1.5px dashed rgba(107,181,181,0.45); border-radius: 50px; font-family: var(--font-block); font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--driftwood-dark); font-weight: 400; white-space: nowrap; flex-shrink: 0; opacity: 0.65; }
+.rnr-dates-note { max-width: 520px; margin: 0 auto; font-family: var(--font-elegant); font-style: italic; font-size: 0.95rem; color: var(--driftwood-dark); line-height: 1.7; }
+@media (max-width: 640px) { .rnr-dates-grid { grid-template-columns: 1fr; border-left: none; } .rnr-date-card { border-right: none; } }
+
+/* QUOTE */
+.quote-strip { background: var(--earth); padding: 80px 60px; text-align: center; }
+.quote-strip blockquote { font-family: var(--font-elegant); font-size: clamp(1.5rem, 3vw, 2.4rem); font-weight: 300; font-style: italic; color: rgba(255,255,255,0.9); max-width: 820px; margin: 0 auto 16px; line-height: 1.55; }
+.quote-strip cite { font-family: var(--font-block); font-size: 0.62rem; letter-spacing: 0.32em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
+
+/* FINAL CTA */
+.final-cta { background: var(--deep); padding: 100px 40px; text-align: center; position: relative; overflow: hidden; }
+.final-cta::before { content: ''; position: absolute; top: -60%; left: -40%; width: 180%; height: 220%; background: radial-gradient(ellipse, rgba(255,255,255,0.04) 0%, transparent 60%); }
+.final-cta .eyebrow { color: var(--ocean-light); opacity: 0.8; margin-bottom: 20px; }
+.final-cta h2 { font-family: var(--font-elegant); font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 300; color: var(--white); margin-bottom: 12px; }
+.final-cta .sub { font-family: var(--font-elegant); font-style: italic; color: rgba(255,255,255,0.5); font-size: 1.05rem; margin-bottom: 44px; display: block; }
+.cta-btn { display: inline-block; padding: 15px 48px; background: var(--white); color: var(--deep); text-decoration: none; font-family: var(--font-block); font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 400; border-radius: 50px; transition: all 0.4s ease; }
+.cta-btn:hover { background: var(--ocean); color: var(--white); }
+.cta-btn-outline { background: transparent; color: var(--white) !important; border: 1px solid rgba(255,255,255,0.5); margin-left: 12px; }
+.cta-btn-outline:hover { background: rgba(255,255,255,0.1) !important; border-color: rgba(255,255,255,0.8); }
+
+footer { padding: 56px 40px; background: #6b5a48; text-align: center; }
+footer .footer-address { font-family: var(--font-brush); font-size: 1.4rem; color: var(--white); opacity: 0.85; margin-bottom: 14px; display: block; }
+footer p { font-size: 0.85rem; color: var(--white); opacity: 0.8; letter-spacing: 0.08em; font-weight: 300; }
+footer a { color: var(--white); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="BIKINI BOOTCAMP LOGO BEIGE.PNG" alt="Bikini Bootcamp" class="nav-logo-img"/>
+  </a>
+  <ul class="nav-links">
+    <li class="nav-dropdown">
+      <a href="index.html">Our Retreats</a>
+      <div class="dropdown-menu">
+        <a href="index.html">Bikini Bootcamp</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="retreat-activities.html">Experience</a>
+      <div class="dropdown-menu">
+        <a href="retreat-activities.html">A Typical Day</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="rituals-ceremonies.html">Rituals &amp; Ceremonies</a>
+        <a href="spa-therapists.html">Our Healers</a>
+        <a href="restoreandrenew.html">Restore &amp; Renew</a>
+      </div>
+    </li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="groups.html">Bring a Group</a></li>
+    <li><a href="#dates">Dates</a></li>
+    <li class="nav-dropdown">
+      <a href="about.html">About Us</a>
+      <div class="dropdown-menu">
+        <a href="our-story.html">Our Story</a>
+        <a href="about.html">Founder</a>
+        <a href="press.html">Press</a>
+        <a href="fun-facts.html">Fun Facts</a>
+        <a href="blog.html">Blog</a>
+        <a href="reviews.html">Reviews</a>
+      </div>
+    </li>
+    <li><a href="#dates" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow">Bikini Bootcamp &mdash; Amansala Tulum</span>
+    <h1>Restore<br>&amp; Renew</h1>
+    <p>A softer, deeper retreat designed for those who need to slow down, breathe, and come back to themselves.</p>
+    <a href="#included" class="hero-btn">What's Included</a>
+  </div>
+</section>
+
+<!-- INTRO -->
+<div class="intro-strip">
+  <p>Restore &amp; Renew is our most nurturing retreat — a carefully crafted six-day experience rooted in gentle movement, deep rest, healing touch, and the restorative power of the Caribbean coast. No intensity required. Just you, showing up as you are.</p>
+</div>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included-section" id="included">
+  <div class="included-inner">
+    <div class="included-header">
+      <span class="eyebrow">Everything You Need</span>
+      <h2 class="section-h2">What's Included</h2>
+      <span class="sub">Based on 6 Days at Amansala, Tulum</span>
+    </div>
+
+    <div class="included-grid">
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>All Meals</h4>
+          <p>Healthy, delicious, and lovingly prepared — all meals included except one offsite dinner to explore Tulum.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Accommodations</h4>
+          <p>Beachfront and garden rooms steps from the Caribbean sea at Amansala resort.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>3 x 60-Minute Massages</h4>
+          <p>Three full-hour massage sessions per person, delivered by our expert healing team.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Daily Yoga</h4>
+          <p>Most days include two yoga classes — morning and evening — from vinyasa to restorative yin.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Daily Pilates or Dance</h4>
+          <p>Joyful, low-impact movement to tone, energize, and lift your spirits every day.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Morning Beachwalks</h4>
+          <p>Start each day with a grounding walk along one of Tulum's most beautiful stretches of beach.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Morning Meditation</h4>
+          <p>A guided meditation to set your intentions and ease gently into each day.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Local Tours</h4>
+          <p>Curated excursions to the highlights of Tulum — cenotes, ruins, mangroves, and more.</p>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="included-check"></div>
+        <div class="included-item-text">
+          <h4>Mayan Clay Treatment</h4>
+          <p>A beachside mineral clay ceremony — self-applied, meditative, and deeply grounding.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="included-note">
+      <p>Please note: shared rooms can only be booked by two friends traveling together.</p>
+      <p>You cannot book a shared room by yourself.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO PANELS -->
+<div class="panels">
+  <div class="panel">
+    <img src="strip-yoga2.jpg" alt="Yoga at Amansala">
+    <div class="panel-label">Daily Yoga</div>
+  </div>
+  <div class="panel">
+    <img src="spa-massage-included.jpg" alt="Massage at Amansala">
+    <div class="panel-label">3 Massages Included</div>
+  </div>
+  <div class="panel">
+    <img src="beach-walk-blast.jpg" alt="Morning beachwalks">
+    <div class="panel-label">Morning Beachwalks</div>
+  </div>
+</div>
+
+<!-- RECONNECT SECTION -->
+<section class="reconnect">
+  <div class="reconnect-inner">
+    <div class="reconnect-header">
+      <span class="eyebrow">The Experience</span>
+      <h2>Reconnect with Yourself</h2>
+      <p>Along the idyllic white sands of one of the world's best beaches.</p>
+    </div>
+    <div class="reconnect-pillars">
+
+      <!-- MIND -->
+      <div class="pillar">
+        <div class="pillar-img">
+          <img src="class-meditation.jpg" alt="Meditation on the beach">
+        </div>
+        <div class="pillar-name">Mind</div>
+        <ul class="pillar-items">
+          <li>Meditation <span>&#8964;</span></li>
+          <li>Morning Pages <span>&#8964;</span></li>
+          <li>Breathwork &amp; Pranayama <span>&#8964;</span></li>
+        </ul>
+      </div>
+
+      <!-- BODY -->
+      <div class="pillar">
+        <div class="pillar-img">
+          <img src="class-yoga-oceanview.png" alt="Yoga class with ocean view at Amansala">
+        </div>
+        <div class="pillar-name">Body</div>
+        <ul class="pillar-items">
+          <li>Pilates <span>&#8964;</span></li>
+          <li>Vinyasa Yoga <span>&#8964;</span></li>
+          <li>Yin Yoga <span>&#8964;</span></li>
+          <li>Dance Classes <span>&#8964;</span></li>
+          <li>Nourishing Food <span>&#8964;</span></li>
+        </ul>
+      </div>
+
+      <!-- SPIRIT -->
+      <div class="pillar">
+        <div class="pillar-img">
+          <img src="beach-walk-blast.jpg" alt="Spirit and community">
+        </div>
+        <div class="pillar-name">Spirit</div>
+        <ul class="pillar-items">
+          <li>Local Adventures <span>&#8964;</span></li>
+          <li>Mayan Clay Meditation <span>&#8964;</span></li>
+          <li>Body work by local healers <span>&#8964;</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MASSAGE HIGHLIGHT -->
+<div class="massage-highlight">
+  <span class="eyebrow">Signature Inclusion</span>
+  <h2>3 x 60-Minute Massages — Included</h2>
+  <p>Every guest receives three one-hour massage sessions delivered by our expert spa team, rooted in Mayan healing traditions and holistic bodywork.</p>
+</div>
+
+<!-- ACTIVITIES GRID -->
+<section class="activities">
+  <div class="activities-inner">
+    <div class="activities-header">
+      <span class="eyebrow">Your Days</span>
+      <h2 class="section-h2">Gentle Movement, Deep Rest</h2>
+    </div>
+    <div class="activities-grid">
+      <div class="activity-card">
+        <img src="class-vinyasa.jpg" alt="Vinyasa yoga">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Yoga</h4>
+          <span>Up to twice daily</span>
+        </div>
+      </div>
+      <div class="activity-card">
+        <img src="class-pilates.jpg" alt="Pilates">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Pilates</h4>
+          <span>Daily</span>
+        </div>
+      </div>
+      <div class="activity-card">
+        <img src="class-meditation.jpg" alt="Meditation">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Meditation</h4>
+          <span>Every morning</span>
+        </div>
+      </div>
+      <div class="activity-card">
+        <img src="strip-dance.jpg" alt="Dance class">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Dance</h4>
+          <span>Joyful movement</span>
+        </div>
+      </div>
+      <div class="activity-card">
+        <img src="ceremony-mayan-clay.jpg" alt="Mayan Clay Ritual">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Mayan Clay</h4>
+          <span>Beachside ceremony</span>
+        </div>
+      </div>
+      <div class="activity-card">
+        <img src="tour-cenote.jpg" alt="Cenote excursion">
+        <div class="activity-card-overlay"></div>
+        <div class="activity-card-label">
+          <h4>Local Tours</h4>
+          <span>Cenotes &amp; ruins</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DATES -->
+<section class="rnr-dates" id="dates">
+  <span class="section-label">2026 Retreat Dates</span>
+  <h2>Restore &amp; Renew</h2>
+  <span class="sub">Select your week &mdash; limited spots available</span>
+  <div class="rnr-dates-grid">
+    <a href="https://retreattulum.wetravel.com/checkout_embed?uuid=19078936" target="_blank" class="rnr-date-card">
+      <span class="date-range">May 24 &ndash; 30</span>
+      <span class="book-link">Book Now &rarr;</span>
+    </a>
+    <a href="https://retreattulum.wetravel.com/checkout_embed?uuid=72926767" target="_blank" class="rnr-date-card">
+      <span class="date-range">June 17 &ndash; 23</span>
+      <span class="book-link">Book Now &rarr;</span>
+    </a>
+    <a href="https://retreattulum.wetravel.com/checkout_embed?uuid=90127241" target="_blank" class="rnr-date-card">
+      <span class="date-range">June 30 &ndash; July 6</span>
+      <span class="book-link">Book Now &rarr;</span>
+    </a>
+    <a href="https://retreattulum.wetravel.com/checkout_embed?uuid=13174730" target="_blank" class="rnr-date-card">
+      <span class="date-range">August 15 &ndash; 21</span>
+      <span class="book-link">Book Now &rarr;</span>
+    </a>
+    <a href="https://retreattulum.wetravel.com/checkout_embed?uuid=74378273" target="_blank" class="rnr-date-card">
+      <span class="date-range">Sept 4 &ndash; 10</span>
+      <span class="book-link">Book Now &rarr;</span>
+    </a>
+    <div class="rnr-date-card" style="cursor:default;">
+      <span class="date-range">Oct 10 &ndash; 16</span>
+      <span class="soon-link">Coming Soon</span>
+    </div>
+    <div class="rnr-date-card" style="cursor:default;">
+      <span class="date-range">Nov 14 &ndash; 20</span>
+      <span class="soon-link">Coming Soon</span>
+    </div>
+    <div class="rnr-date-card" style="cursor:default;">
+      <span class="date-range">Dec 7 &ndash; 13</span>
+      <span class="soon-link">Coming Soon</span>
+    </div>
+    <div class="rnr-date-card" style="cursor:default;">
+      <span class="date-range">Dec 22 &ndash; 28</span>
+      <span class="soon-link">Coming Soon</span>
+    </div>
+    <div class="rnr-date-card" style="cursor:default;">
+      <span class="date-range">Dec 28 &ndash; Jan 3</span>
+      <span class="soon-link">Coming Soon</span>
+    </div>
+  </div>
+  <p class="rnr-dates-note">If you are unable to attend during a scheduled event, we can create a customized program for you.</p>
+</section>
+<script src="https://cdn.wetravel.com/widgets/embed_checkout.js"></script>
+
+<!-- QUOTE -->
+<div class="quote-strip">
+  <blockquote>"We promise to send you back feeling better than when you arrived — with a glow lasting long after your sun tan has faded."</blockquote>
+  <cite>Bikini Bootcamp &mdash; Amansala, Tulum</cite>
+</div>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <span class="eyebrow">Your Time to Rest</span>
+  <h2>Restore &amp; Renew</h2>
+  <span class="sub">6 days of deep restoration on the beaches of Tulum</span>
+  <div>
+    <a href="#dates" class="cta-btn">View Dates &amp; Rates</a>
+    <a href="https://55903.17hats.com/p#/lcf/xbvkvbsksttsvvvpczcfbdwttprxxrkn" target="_blank" rel="noopener" class="cta-btn cta-btn-outline">Ask a Question</a>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-address">KM 5.5 Boca Paila / Tulum, Mexico</p>
+  <p style="margin-bottom:8px;"><a href="faq.html" style="color:#6bb5b5;">FAQ</a></p>
+  <p style="margin-bottom:10px;">
+    <a href="https://www.instagram.com/amansalatulum/" target="_blank" rel="noopener" style="margin:0 12px;">@amansalatulum</a>
+    &middot;
+    <a href="https://www.instagram.com/bikinibootcamptulum/" target="_blank" rel="noopener" style="margin:0 12px;">@bikinibootcamptulum</a>
+  </p>
+  <p>&copy; 2026 Bikini Bootcamp at <a href="https://www.amansala.com">Amansala</a>. All rights reserved.</p>
+  <p><a href="terms.html" style="color:#6bb5b5;">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html" style="color:#6bb5b5;">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="cancellation.html" style="color:#6bb5b5;">Cancellation Policy</a></p>
+</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+</script>
+</body>
+</html>
